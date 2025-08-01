@@ -1,0 +1,111 @@
+/* LegalPage: ana kapsayıcı */
+.legalpage-container {
+  display: flex;
+  max-width: 1500px;
+  margin: 48px auto 0 auto;
+  box-shadow: 0 4px 28px 0 #3d9df218;
+  border-radius: 18px;
+  background: #fff;
+  min-height: 440px;
+  overflow: hidden;
+}
+
+/* Sol sidebar */
+.legalpage-sidebar {
+  min-width: 230px;
+  max-width: 250px;
+  background: #f5f8ff;
+  border-right: 2px solid #f0f3fa;
+  display: flex;
+  flex-direction: column;
+  padding: 30px 0 30px 0;
+}
+
+.legalpage-tab-btn {
+  padding: 15px 26px;
+  font-size: 18px;
+  color: #2950c7;
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  border-left: 3.5px solid transparent;
+  font-weight: 500;
+  outline: none;
+}
+
+.legalpage-tab-btn.active,
+.legalpage-tab-btn:hover {
+  background: #eaf2ff;
+  color: #0742f2;
+  border-left: 3.5px solid #1760bf;
+}
+
+/* Sağ içerik alanı */
+.legalpage-content {
+  flex: 1;
+  padding: 45px 40px 35px 46px;
+  font-size: 17px;
+  color: #1e283d;
+  background: #fff;
+  min-height: 300px;
+  border-radius: 0 18px 18px 0;
+  /* Responsive uyum */
+  overflow-x: auto;
+}
+
+.legalpage-content h3 {
+  color: #1760bf;
+  font-size: 2.1rem;
+  font-weight: 700;
+  margin-bottom: 19px;
+}
+
+.legalpage-content ul, .legalpage-content ol {
+  margin: 15px 0 15px 18px;
+}
+
+.legalpage-content a {
+  color: #1760bf;
+  text-decoration: underline;
+  font-weight: 500;
+}
+.legalpage-content a:hover {
+  color: #0742f2;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .legalpage-container {
+    flex-direction: column;
+    min-width: 0;
+  }
+  .legalpage-sidebar {
+    flex-direction: row;
+    min-width: 0;
+    max-width: none;
+    border-right: none;
+    border-bottom: 2px solid #f0f3fa;
+    padding: 0 0 0 0;
+    justify-content: flex-start;
+    align-items: stretch;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  .legalpage-tab-btn {
+    border-left: none;
+    border-bottom: 3.5px solid transparent;
+    padding: 13px 19px;
+    font-size: 16px;
+  }
+  .legalpage-tab-btn.active,
+  .legalpage-tab-btn:hover {
+    background: #eaf2ff;
+    border-bottom: 3.5px solid #1760bf;
+    color: #0742f2;
+  }
+  .legalpage-content {
+    border-radius: 0 0 18px 18px;
+    padding: 32px 12px 30px 12px;
+  }
+}

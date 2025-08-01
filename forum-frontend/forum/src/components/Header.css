@@ -1,0 +1,430 @@
+.header {
+  background: #ffffff;
+  border-bottom: 1.5px solid #c7d8f5;
+  box-shadow: 0 3px 20px 0 rgba(7, 66, 242, 0.06);
+}
+
+.header-top-banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 0 0;
+  background: #e3ecfb;
+}
+
+.header-top-banner img {
+  max-width: 1500px;
+  width: 98vw;
+  height: 55px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 24px;
+  max-width: 1500px;
+  margin: 0 auto;
+  gap: 12px;
+  min-height: 60px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.header-nav {
+  display: flex;
+  gap: 14px;
+}
+
+.header-nav a {
+  color: #1e2a4a;
+  font-size: 1.05rem;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 9px 12px;
+  border-radius: 7px;
+}
+
+.header-nav a:hover {
+  background: #d7e7fd;
+  color: #1760BF;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-search-area {
+  display: flex;
+  align-items: center;
+  background: #f4f7fd;
+  border: 1.5px solid #c7d8f5;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #0742f217;
+  min-width: 220px;
+  max-width: 330px;
+  height: 40px;
+  padding: 0;
+  overflow: hidden;
+  transition: border-color 0.18s, box-shadow 0.18s;
+}
+
+.header-search-area:focus-within {
+  border-color: #1760BF;
+  box-shadow: 0 4px 18px #1760bf24;
+}
+
+.header-search-btn {
+  border: none;
+  background: none;
+  padding: 0 13px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  color: #5e7ac8;
+  transition: color 0.14s, background 0.14s;
+  outline: none;
+}
+
+.header-search-btn:hover, .header-search-btn:focus {
+  background: #e0edff;
+  color: #0742f2;
+}
+
+.search-icon {
+  font-size: 1.28rem;
+}
+
+.header-search {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 0 13px 0 0;
+  font-size: 1rem;
+  color: #273356;
+  height: 100%;
+}
+
+.header-search::placeholder {
+  color: #8ba2c2;
+  opacity: 1;
+}
+
+.header-icon-group {
+  position: relative;
+  display: inline-block;
+}
+
+.header-icon-btn {
+  position: relative;
+  background: transparent;
+  border: none;
+  font-size: 1.3rem;
+  padding: 8px 13px;
+  cursor: pointer;
+  color: #1e2a4a;
+  border-radius: 7px;
+}
+
+.header-icon-btn:hover,
+.header-icon-btn:focus {
+  background: #eaf2ff;
+  color: #0742F2;
+}
+
+/* Tema toggle (gündüz) butonu sadece light mode için */
+.theme-toggle-btn,
+.dark-toggle {
+  border: none;
+  border-radius: 10px;
+  background: #f1f5f9;
+  color: #1e293b;
+  padding: 8px 12px;
+  font-size: 1.3rem;
+  cursor: pointer;
+  box-shadow: 0 1px 8px 0 rgba(7, 66, 242, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+}
+
+.theme-toggle-btn:hover,
+.dark-toggle:hover {
+  background: #e2e8f0;
+  color: #2563eb;
+}
+
+/* Toggle ikonunun düzgün ortalanması için */
+.theme-toggle-btn svg,
+.dark-toggle svg {
+  font-size: 1.25em;
+  vertical-align: middle;
+}
+
+/* Bildirim badge */
+.notif-badge {
+  position: absolute;
+  top: -5px;
+  right: -14px;
+  min-width: 20px;
+  height: 19px;
+  background: #e44c4c;
+  color: #fff;
+  font-size: 0.97rem;
+  font-weight: 700;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.14);
+  z-index: 2;
+  padding: 0 6px;
+  pointer-events: none;
+}
+
+.notif-dropdown {
+  background: #fff;
+  border-radius: 13px;
+  min-width: 320px;
+  box-shadow: 0 8px 40px rgba(7,66,242,.14);
+  padding: 8px 0;
+  position: absolute;
+  top: 110%;
+  right: 0;
+  z-index: 1010;
+  border: 1.5px solid #e5eafe;
+}
+
+/* DM Aksiyon Butonları */
+.dm-dropdown-actions {
+  padding: 10px 12px 7px 12px;
+  display: flex;
+  gap: 10px;
+  justify-content: flex-start;
+}
+
+.dm-action-btn {
+  padding: 7px 83px;
+  background: #eaf2ff;
+  color: #1760BF;
+  border: none;
+  border-radius: 7px;
+  font-weight: 500;
+  cursor: pointer;
+  outline: none;
+  box-shadow: 0 2px 8px #1760bf08;
+  display: inline-block;
+}
+
+.dm-action-btn:hover {
+  background: #d7e7fd;
+  color: #0742F2;
+}
+
+.notif-item {
+  display: flex;
+  align-items: center;
+  background: #f6f8ff;
+  color: #283456;
+  padding: 10px 18px 10px 10px;
+  border-radius: 8px;
+  margin: 0 10px 8px 10px;
+  position: relative;
+  cursor: pointer;
+  user-select: none;
+  border: 1px solid transparent;
+}
+
+.notif-item:last-child {
+  border-bottom: none;
+}
+.notif-item:hover {
+  background: #eaf4ff;
+  color: #13204a;
+}
+.notif-item.empty {
+  color: #8ca0b7;
+  font-style: italic;
+  background: none !important;
+}
+.notif-check {
+  margin-right: 12px;
+  font-size: 1.18rem;
+  color: #7a8dfd;
+  opacity: 0.7;
+  cursor: pointer;
+}
+.notif-item.read {
+  background: #e6f5e8 !important;
+  color: #8ca0b7 !important;
+  opacity: 0.69;
+}
+.notif-item.just-read .notif-check {
+  animation: notifCheckAnim 0.46s;
+}
+@keyframes notifCheckAnim {
+  0%   { transform: scale(0.4) rotate(-30deg); opacity: 0.2;}
+  65%  { transform: scale(1.33) rotate(12deg); opacity: 1;}
+  100% { transform: scale(1) rotate(0);}
+}
+.notif-check .checked {
+  color: #22c55e;
+  opacity: 1;
+  transform: scale(1.15) rotate(10deg);
+  filter: drop-shadow(0 2px 9px #22c55e60);
+}
+.notif-item.read .notif-check {
+  color: #22c55e;
+  opacity: 1;
+}
+
+.notif-text {
+  flex: 1;
+  font-size: 1rem;
+  margin-right: 14px;
+  cursor: pointer;
+}
+
+.notif-delete {
+  color: #ea4c4c;
+  opacity: 0.7;
+  font-size: 1.13rem;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: opacity 0.17s, color 0.19s;
+}
+.notif-delete:hover {
+  color: #f55555;
+  opacity: 1;
+}
+
+.notif-item.notif-deleting {
+  opacity: 0;
+  transform: scale(0.9) translateX(40px);
+  transition: opacity 0.48s cubic-bezier(.55,0,.5,1), transform 0.48s cubic-bezier(.52,0,.57,1);
+}
+
+.profile-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 180px;
+}
+.profile-button:hover {
+  background: rgba(13, 78, 204, 0.07);
+}
+.header-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #dbe7f9;
+}
+.header-username {
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin: auto;
+  color: #1e2a4a;
+}
+.header-profile-icon {
+  position: relative;
+}
+.profile-dropdown {
+  position: absolute;
+  top: 110%;
+  right: 0;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 8px 32px rgba(7, 66, 242, 0.15);
+  padding: 4px 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  min-width: 180px;
+}
+.profile-dropdown-btn {
+  background: none;
+  border: none;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  color: #1e2a4a;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+.profile-dropdown-btn:hover {
+  background: #e6f0ff;
+  color: #1760BF;
+}
+.dropdown-separator {
+  height: 1px;
+  background: #d5e3fb;
+  margin: 4px 0;
+  width: 100%;
+}
+
+/* Weather */
+.weather-bar-marquee {
+  overflow: hidden;
+  width: 100vw;
+  font-size: 15px;
+  padding: 6px 0;
+  white-space: nowrap;
+  border-bottom: 1.5px solid #dedede; /* Light için */
+  background: #f6f8fc;
+  color: #232c3d;
+}
+
+.weather-marquee-inner {
+  display: inline-block;
+  white-space: nowrap;
+  animation: marquee 170s linear infinite;
+}
+
+.weather-bar-marquee span {
+  min-width: 30px;
+  display: inline-block;
+}
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .header-bar {
+    flex-direction: column;
+    padding: 8px 2vw;
+  }
+  .header-left,
+  .header-right {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .header-search {
+    width: 90vw;
+    max-width: 200px;
+  }
+}

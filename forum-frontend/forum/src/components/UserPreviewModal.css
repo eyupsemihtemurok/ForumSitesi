@@ -1,0 +1,194 @@
+.username-hover-parent {
+  position: relative;
+}
+.user-modal-card {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fff;
+  color: #1d2533;
+  border-radius: 14px;
+  box-shadow: 0 7px 32px #0002, 0 1.5px 5px #21304809;
+  border: 1.5px solid #e0e6f5;
+  min-width: 285px;
+  max-width: 320px;
+  padding: 15px 17px 12px 17px;
+  z-index: 1200;
+  animation: userModalFadeIn .15s cubic-bezier(.16,1,.32,1) both;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+@keyframes userModalFadeIn {
+  0% { opacity: 0; transform: translateX(-50%) translateY(18px) scale(.96);}
+  100% { opacity: 1; transform: translateX(-50%) translateY(0) scale(1);}
+}
+.user-modal-card::before {
+  content: "";
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 0 12px 13px 12px;
+  border-style: solid;
+  border-color: transparent transparent #fff transparent;
+  filter: drop-shadow(0 2px 6px #0001);
+}
+.user-modal-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #e8ecf6;
+  color: #507ef5;
+  border: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 9px #0742f212;
+  transition: background 0.13s, color 0.15s;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.user-modal-close:hover { background: #d3dbe7; color: #0742f2;}
+
+.user-modal-header {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 5px;
+}
+.user-modal-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid #e2e8f4;
+  object-fit: cover;
+  box-shadow: 0 2px 13px #1760bf14;
+  background: #f0f7ff;
+}
+.user-modal-main {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.user-modal-username {
+  font-weight: bold;
+  font-size: 1.07rem;
+  color: #1760bf;
+  letter-spacing: .01em;
+  padding-right: 2px;
+}
+.user-modal-role {
+  background: #e9f3fe;
+  color: #296beb;
+  border-radius: 6px;
+  padding: 2px 7px 2px 7px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-left: 0;
+  display: inline-block;
+  border: 1.1px solid #e2e8f4;
+  letter-spacing: .02em;
+}
+
+.user-modal-info {
+  font-size: 0.99rem;
+  color: #1760bf;
+  margin-bottom: 7px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: flex-start;
+}
+.user-modal-location,
+.user-modal-join {
+  font-size: 0.98rem;
+  opacity: 0.98;
+}
+.user-modal-join { color: #819fd9;}
+
+.user-modal-stats {
+  display: flex;
+  justify-content: center;
+  gap: 44px;
+  margin: 12px 0 7px 0;
+}
+.user-modal-stats span {
+  font-size: 0.95rem;
+  color: #657ea0;
+}
+.user-modal-stats b {
+  font-size: 1.08rem;
+  color: #0742f2;
+  display: block;
+  margin-top: 2px;
+  font-weight: 600;
+  letter-spacing: .01em;
+}
+
+.user-modal-actions {
+  display: flex;
+  gap: 7px;
+  justify-content: center;
+  margin-top: 7px;
+}
+.user-modal-btn {
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 0.93rem;
+  padding: 4px 12px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: #f4f6fa;
+  color: #1760bf;
+  transition: 
+    background 0.17s cubic-bezier(.16,1,.32,1), 
+    color 0.17s cubic-bezier(.16,1,.32,1),
+    transform 0.13s;
+  box-shadow: 0 1px 6px #0742f212;
+}
+
+.user-modal-btn svg { 
+  font-size: 1.04em; 
+  opacity: 0.80; 
+  margin-right: 3px; 
+}
+
+.btn-follow {
+  background: #1760bf;
+  color: #fff;
+}
+.btn-follow:hover { 
+  background: #094ab4; 
+  color: #fff;
+  transform: translateY(-2px) scale(1.04);
+}
+
+.btn-block {
+  background: #e44c5c;
+  color: #fff;
+}
+.btn-block:hover { 
+  background: #b92e3b; 
+  color: #fff;
+  transform: translateY(-2px) scale(1.04);
+}
+
+.btn-dm {
+  background: #f4f6fa;
+  color: #1760bf;
+  border: 1.3px solid #c3d3ef;
+}
+.btn-dm:hover { 
+  background: #1760bf; 
+  color: #fff;
+  border-color: #1760bf;
+  transform: translateY(-2px) scale(1.04);
+}

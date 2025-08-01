@@ -1,0 +1,359 @@
+/* GENEL: Temel font ve arka plan (açık tema varsayılan) */
+body {
+  background: #f0f4ff;
+  color: #1e2a4a;   
+  min-height: 100vh;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+}
+
+/* Ortalayıcı dış kapsayıcı */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Logo */
+.login-logo {
+  width: 48px;
+  margin: 28px auto 0;
+  display: block;
+  border-radius: 30px;
+}
+
+/* Başlık ve açıklama */
+.login-title {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  letter-spacing: 0.5px;
+}
+.login-desc {
+  text-align: center;
+  color: #5c7ca3;
+  font-size: 1rem;
+  margin-bottom: 35px;
+}
+
+/* Giriş kutusu */
+.login-box {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 10px 36px 0 rgba(7, 66, 242, 0.25);
+  padding: 2rem 2.2rem 1.5rem 2.2rem;
+  margin-bottom: 20px;
+}
+
+/* Input grupları ve etiketler */
+.input-group label {
+  display: block;
+  font-size: 1rem;
+  margin-bottom: 7px;
+  color: #144c9c;
+  font-weight: 600;
+}
+
+/* Input + ikon */
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  background: #e3ecfb;
+  border-radius: 8px;
+  padding: 0.5rem 0.8rem;
+  border: 1.5px solid #c7d8f5;
+  margin-bottom: 7px;
+}
+
+/* Input kutusu */
+.input-wrapper input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #1e2a4a;
+  font-size: 1rem;
+  padding: 7px 5px;
+  outline: none;
+}
+.input-wrapper input::placeholder {
+  color: #7b91b1;
+}
+
+/* Input ikonları */
+.input-icon {
+  color: #5a84c5;
+  font-size: 1.15rem;
+  margin-right: 8px;
+}
+.input-action {
+  color: #3D9DF2;
+  cursor: pointer;
+  margin-left: 8px;
+  font-size: 1.15rem;
+}
+
+/* Remember me ve Forgot */
+.login-form-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.97rem;
+  margin: 8px 0 18px 0;
+}
+.forgot-link {
+  color: #3D9DF2;
+  text-decoration: none;
+  font-size: 0.97rem;
+}
+.forgot-link:hover {
+  text-decoration: underline;
+  color: #1760BF;
+}
+
+/* Giriş butonu */
+.login-btn {
+  width: 100%;
+  padding: 11px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  background: linear-gradient(90deg,#1760BF 0%,#3D9DF2 100%);
+  color: #fff;
+  margin: 16px 0 9px 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+.login-btn:hover {
+  filter: brightness(0.98);
+}
+
+/* Divider */
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 15px 0;
+}
+.divider-line {
+  flex: 1;
+  height: 1px;
+  background: #b7cdf3;
+  margin: 0 10px;
+}
+
+/* Sosyal giriş */
+.social-btn {
+  width: 100%;
+  padding: 10px 0;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 11px;
+  font-size: 1rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e0ebff;
+  color: #1c2b4d;
+  cursor: pointer;
+  gap: 10px;
+}
+.social-btn.google .google-logo {
+  width: 20px;
+  height: auto;
+  object-fit: contain;
+}
+.social-btn:hover {
+  background: #d1e2ff;
+}
+
+/* Hata ekranı */
+.login-error {
+  background: #e2f0ff;
+  color: #0d3b80;
+  padding: 7px 13px;
+  border-radius: 7px;
+  margin-bottom: 13px;
+  font-size: 0.98rem;
+  font-weight: 500;
+  text-align: left;
+}
+
+/* Footer */
+.footer-text {
+  color: #6e89b6;
+  font-size: 0.9rem;
+  text-align: center;
+  margin: 3px 0;
+}
+.footer-link {
+  color: #3D9DF2;
+  text-decoration: none;
+  margin-left: 4px;
+  font-size: 1rem;
+}
+.footer-link:hover {
+  text-decoration: underline;
+  color: #1760BF;
+}
+
+/* Modal */
+.login-modal-center {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  background: #1e203b00;
+  backdrop-filter: blur(2px);
+}
+.login-modal-box {
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 6px 32px rgba(0,0,0,0.38);
+  padding: 34px 32px 22px 32px;
+  min-width: 330px;
+  max-width: 90vw;
+  min-height: 50px;
+  position: relative;
+  color: #144c9c;
+  animation: adminModalPop 0.25s cubic-bezier(0.4, 1.7, 0.6, 1) both;
+}
+.modal-overlay, .modal-wrapper {
+  display: none !important;
+}
+.modal-close-btn {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: #1760bf;
+  box-shadow: 0 5px 15px #1760bfb3;
+  font-size: 20px;
+  color: #fff;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 2;
+  transition: transform 0.2s ease;
+}
+
+.modal-close-btn:hover {
+  background-color: #3d9df2;
+  transform: scale(1.1);
+}
+
+/* Forgat Password */
+.forgot-form {
+  padding: 6px 0 10px 0;
+}
+
+.forgot-form h2,
+.forgot-form .login-title {
+  font-size: 1.5rem;
+  color: #1760BF;
+  font-weight: 700;
+  margin-bottom: 18px;
+  text-align: center;
+  letter-spacing: 0.1px;
+}
+
+.forgot-form input[type="text"],
+.forgot-form input[type="password"],
+.forgot-form input[type="email"] {
+  width: 100%;
+  padding: 12px 13px;
+  font-size: 1.07rem;
+  border: 1.6px solid #c6daf5;
+  border-radius: 8px;
+  background: #e9f2ff;
+  color: #232c3d;
+  outline: none;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+  transition: border-color 0.21s, background 0.21s;
+}
+.forgot-form input:focus {
+  border-color: #1760BF;
+  background: #e0edff;
+}
+
+.forgot-form .login-btn {
+  width: 100%;
+  padding: 12px 0;
+  border-radius: 9px;
+  background: linear-gradient(90deg, #1760BF 0%, #3D9DF2 100%);
+  color: #fff;
+  font-size: 1.14rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 0;
+  margin-top: 10px;
+  box-shadow: 0 2px 8px #1760bf12;
+  transition: filter .18s;
+  letter-spacing: 0.1px;
+}
+.forgot-form .login-btn:hover {
+  filter: brightness(0.96);
+}
+
+.forgot-form .form-message {
+  margin-top: 12px;
+  font-size: 1rem;
+  text-align: center;
+  border-radius: 7px;
+  padding: 7px 0;
+}
+.forgot-form .form-message.success {
+  color: #158460;
+  background: #e8f7f2;
+}
+.forgot-form .form-message.error {
+  color: #b70025;
+  background: #ffe8ee;
+}
+
+/* === Başarı ekranı === */
+.forgot-success {
+  padding: 28px 0 18px 0;
+  text-align: center;
+}
+.forgot-success b {
+  font-size: 1.27rem;
+  font-weight: 700;
+  color: #1661bc;
+  letter-spacing: 0.2px;
+  display: block;
+  margin-bottom: 22px;
+}
+.forgot-success .login-btn {
+  width: 85%;
+  margin: 0 auto;
+  display: block;
+  padding: 11px 0;
+  font-size: 1.12rem;
+  border-radius: 9px;
+  background: linear-gradient(90deg,#1760BF 0%,#3D9DF2 100%);
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #1760bf13;
+  transition: filter .18s;
+}
+.forgot-success .login-btn:hover {
+  filter: brightness(0.98);
+}

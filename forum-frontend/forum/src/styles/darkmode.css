@@ -1,0 +1,2264 @@
+body.dark-mode {
+  background: #16181d;
+  color: #ececec;
+}
+
+/* === HEADER & BANNER === */
+body.dark-mode .header {
+  background: #191b20;
+  border-bottom: 1.5px solid #23252b;
+  box-shadow: 0 2px 14px 0 #000a;
+}
+body.dark-mode .header-top-banner {
+  background: #202228;
+}
+body.dark-mode .header-logo img {
+  background: #23252b;
+}
+body.dark-mode .header-bar {
+  background: transparent;
+}
+body.dark-mode .header-username {
+  color: #ececec;
+}
+body.dark-mode .header-avatar {
+  background: #23262b;
+}
+body.dark-mode .header-left,
+body.dark-mode .header-right {
+  background: transparent;
+}
+
+/* === SEARCH BAR === */
+body.dark-mode .header-search-area {
+  background: #0606067a;
+  border: 1.5px solid #3d9df278;
+  box-shadow: 0 2px 9px #0c273912;
+}
+
+body.dark-mode .header-search-area:focus-within {
+  border-color: #52c5f2;
+  box-shadow: 0 4px 18px #3d9df233;
+}
+
+body.dark-mode .header-search-btn {
+  color: #b8d7fd;
+  background: none;
+}
+body.dark-mode .header-search-btn:hover,
+body.dark-mode .header-search-btn:focus {
+  background: #21293c;
+  color: #52c5f2;
+}
+
+body.dark-mode .header-search {
+  color: #f1f5fe;
+}
+body.dark-mode .header-search::placeholder {
+  color: #90b3e1;
+}
+
+/* === NAVBAR LINKS === */
+body.dark-mode .header-nav a {
+  color: #ececec;
+}
+body.dark-mode .header-nav a:hover {
+  color: #fff;
+  background: #23252b;
+}
+
+/* === ICON BUTTONS === */
+body.dark-mode .header-icon-btn {
+  color: #ececec;
+}
+body.dark-mode .header-icon-btn:hover,
+body.dark-mode .header-icon-btn:focus {
+  background: #23252b;
+  color: #fff;
+}
+
+/* === THEME TOGGLE BUTTON === */
+body.dark-mode .theme-toggle-btn,
+body.dark-mode .dark-toggle {
+  background: #23252b;
+  color: #ececec;
+  border: none;
+  box-shadow: 0 1px 12px 0 #0007;
+}
+body.dark-mode .theme-toggle-btn:hover,
+body.dark-mode .dark-toggle:hover {
+  background: #292a2e;
+  color: #fff;
+}
+body.dark-mode .theme-toggle-btn svg,
+body.dark-mode .dark-toggle svg {
+  color: #ececec;
+}
+
+/* === NOTIFICATION DROPDOWN === */
+body.dark-mode .notif-badge {
+  background: #e44c4c;
+  color: #fff;
+}
+body.dark-mode .notif-dropdown {
+  background: #23262b;
+  border: 1.5px solid #232326;
+  box-shadow: 0 8px 40px #000a;
+}
+body.dark-mode .notif-item {
+  background: #202228;
+  color: #ececec;
+  border: 1px solid #23262b;
+}
+body.dark-mode .notif-item:hover {
+  background: #242733;
+  color: #fff;
+}
+body.dark-mode .notif-item.read {
+  background: #191b20 !important;
+  color: #7b8495 !important;
+}
+body.dark-mode .notif-check {
+  color: #babfc9;
+}
+body.dark-mode .notif-check .checked,
+body.dark-mode .notif-item.read .notif-check {
+  color: #22c55e;
+}
+body.dark-mode .notif-delete {
+  color: #ec8787;
+}
+body.dark-mode .notif-delete:hover {
+  color: #ffb0b0;
+}
+body.dark-mode .notif-text {
+  color: #ececec;
+}
+body.dark-mode .notif-item.empty {
+  color: #888c93;
+}
+
+/* === DM ACTION BUTTONS === */
+body.dark-mode .dm-action-btn {
+  background: #232326;
+  color: #ececec;
+  border: none;
+}
+body.dark-mode .dm-action-btn:hover {
+  background: #242733;
+  color: #fff;
+}
+
+/* === PROFILE DROPDOWN === */
+body.dark-mode .profile-dropdown {
+  background: #23262b;
+  box-shadow: 0 8px 32px #0007;
+}
+body.dark-mode .profile-dropdown-btn {
+  color: #ececec;
+}
+body.dark-mode .profile-dropdown-btn:hover {
+  background: #23252b;
+  color: #fff;
+}
+body.dark-mode .dropdown-separator {
+  background: #23262b;
+}
+
+/* === FORUM TOP PANEL & TABS === */
+body.dark-mode .forum-top-panel {
+  background: #18191b;
+  box-shadow: 0 4px 18px 0 #000b;
+}
+body.dark-mode .tabs .tab {
+  background: #23262b;
+  color: #babfc9;
+}
+body.dark-mode .tab.active,
+body.dark-mode .tab:hover {
+  background: #282a2d;
+  color: #fff;
+}
+
+/* === TABLES / ROWS === */
+body.dark-mode .messages-table {
+  border-top: 1.7px solid #23262b;
+  background: #18191b;
+  box-shadow: 0 2px 18px #0008;
+}
+body.dark-mode .row.header {
+  color: #babfc9;
+  background: #18191b;
+  border-bottom: 2px solid #23262b;
+}
+body.dark-mode .row {
+  color: #ececec;
+  background: #181b21;
+  border-bottom: 1px solid #23262b;
+}
+body.dark-mode .row:not(.header):hover {
+  background: #232326;
+  box-shadow: 0 8px 30px 0 rgba(61, 157, 242, 0.18);
+}
+
+/* === SIDEBAR === */
+body.dark-mode .sidebar {
+  background: #18191b;
+  color: #ececec;
+  box-shadow: 0 2px 14px 0 #000c;
+}
+body.dark-mode .short-links a {
+  color: #ececec;
+}
+body.dark-mode .short-links a:hover {
+  color: #fff;
+}
+body.dark-mode .forum-stats {
+  color: #ececec;
+}
+body.dark-mode .sidebar h3{
+  color: #ececec;
+}
+/* === CATEGORY CARDS === */
+body.dark-mode .category-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  background: #18191b;
+  border-radius: 18px;
+  padding: 18px 24px;
+  box-shadow: 0 2px 18px #06102144;
+  text-decoration: none;
+  color: #dde4fa;
+  transition: box-shadow 0.18s, transform 0.13s;
+  cursor: pointer;
+  border: none;
+}
+
+body.dark-mode .category-card:hover {
+  background: rgba(0, 0, 0, 0.096);
+  box-shadow: 0 4px 28px #00000093, 0 2px 12px #0007;
+  transform: translateY(-2px) scale(1.012);
+}
+body.dark-mode .cat-title {
+  color: #ececec;
+}
+body.dark-mode .cat-desc,
+body.dark-mode .cat-last {
+  color: #babfc9;
+}
+
+/* === LOGIN BOX / FORM === */
+body.dark-mode .login-box {
+  background: #18191b;
+  box-shadow: 0 10px 36px 0 #0007;
+}
+body.dark-mode .login-modal-box {
+  background: #18191b;
+}
+body.dark-mode .login-title {
+  color: #ececec;
+}
+body.dark-mode .login-desc {
+  color: #babfc9;
+}
+body.dark-mode .input-group label {
+  color: #babfc9;
+}
+body.dark-mode .input-wrapper {
+  background: #18191b;
+  border-color: #2c2e35;
+}
+body.dark-mode .input-wrapper input {
+  color: #ececec;
+  background: transparent;
+}
+body.dark-mode .input-wrapper input::placeholder {
+  color: #888c93;
+}
+body.dark-mode .input-icon {
+  color: #babfc9;
+}
+body.dark-mode .input-action {
+  color: #ececec;
+}
+body.dark-mode .login-form-row {
+  color: #babfc9;
+}
+body.dark-mode .forgot-link {
+  color: #ececec;
+}
+body.dark-mode .forgot-link:hover {
+  color: #fff;
+}
+body.dark-mode .login-btn {
+  background: #23252b;
+  color: #ececec;
+}
+body.dark-mode .divider-line {
+  background: #31364a;
+}
+body.dark-mode .social-btn {
+  background: #23262b;
+  color: #ececec;
+}
+body.dark-mode .social-btn:hover {
+  background: #232326;
+}
+body.dark-mode .login-error {
+  background: #23262b;
+  color: #e44c4c;
+}
+
+/* === PROFILE PAGE === */
+body.dark-mode {
+  background: #181b22;
+  color: #ececec;
+}
+body.dark-mode .profile-container {
+  background: #18191b;
+  color: #ececec;
+  box-shadow: 0 8px 36px 0 #000a;
+}
+body.dark-mode .profile-header .profile-username {
+  color: #ececec;
+}
+body.dark-mode .profile-role {
+  background: #23272f;
+  color: #77f6ae;
+}
+body.dark-mode .profile-avatar {
+  background: #232c3d;
+  border-color: #3d9df2;
+}
+body.dark-mode .profile-bio {
+  color: #a9b5c9;
+}
+body.dark-mode .profile-socials a {
+  color: #b7c8ee;
+}
+body.dark-mode .profile-socials a:hover {
+  color: #52c5f2;
+}
+body.dark-mode .profile-stats {
+  background: #0606067a;
+}
+body.dark-mode .profile-stats > div {
+  color: #ececec;
+  border-right: 1px solid #232b3c;
+}
+body.dark-mode .profile-meta {
+  color: #a9b5c9;
+}
+body.dark-mode .profile-topics h3 {
+  color: #ececec;
+}
+body.dark-mode .profile-topics ul {
+  color: #b9c9ea;
+}
+body.dark-mode .profile-tabs {
+  border-bottom: 2.2px solid #222632;
+}
+body.dark-mode .profile-tabs button {
+  color: #b7c8ee;
+  background: none;
+}
+body.dark-mode .profile-tabs button.active,
+body.dark-mode .profile-tabs button:hover {
+  color: #52c5f2;
+  background: #181e28;
+  border-bottom: 2.5px solid #52c5f2;
+}
+body.dark-mode .profile-tab-content {
+  color: #ececec;
+  background: transparent;
+}
+/* Profile Mesaj Düzenleme */
+body.dark-mode .profile-message-editbox {
+  border-radius: 10px;
+  padding: 18px 22px 16px 22px;
+  margin: 4px 0 9px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+body.dark-mode .profile-edit-input {
+  border: 1.4px solid #284076;
+  border-radius: 7px;
+  padding: 10px 14px;
+  background: #232736;
+  font-size: 1.05rem;
+  color: #e7eefc;
+  resize: vertical;
+}
+
+body.dark-mode .profile-edit-input:focus {
+  border-color: #3D9DF2;
+  outline: none;
+  background: #232a3b;
+}
+
+body.dark-mode .profile-edit-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+body.dark-mode .profile-save-btn {
+  background: linear-gradient(90deg, #1760bf 80%, #3d9df2 100%);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 18px;
+  font-size: 1.01rem;
+  cursor: pointer;
+  transition: background 0.18s, opacity 0.2s;
+  box-shadow: 0 2px 8px #3d9df244;
+}
+body.dark-mode .profile-save-btn:disabled {
+  background: #29425a;
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+body.dark-mode .profile-cancel-btn {
+  background: #252d3a;
+  color: #95aac7;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 15px;
+  font-size: 1.01rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.17s, color 0.16s;
+}
+body.dark-mode .profile-cancel-btn:hover {
+  background: #21283a;
+  color: #52C5F2;
+}
+body.dark-mode .blocked-message {
+  color: #ff8a80; /* Açık kırmızı-pembe */
+  background-color: #4a0000; /* Koyu kırmızı */
+  border-color: #ff8a80;
+  box-shadow: 0 4px 15px rgb(255 138 128 / 0.5);
+}
+/* === MESSENGER (DM) === */
+body.dark-mode .messenger-main {
+  background: #18191b;
+  box-shadow: 0 8px 32px #000a;
+}
+body.dark-mode .messenger-sidebar {
+  background: #151618;
+  border-color: #222326;
+}
+body.dark-mode .messenger-title {
+  color: #ececec;
+}
+body.dark-mode .messenger-user,
+body.dark-mode .messenger-user:hover,
+body.dark-mode .messenger-user.active {
+  background: #212224;
+  border: 1.5px solid #232326;
+}
+body.dark-mode .messenger-avatar {
+  background: #202224;
+  border-color: #222326;
+}
+body.dark-mode .messenger-username {
+  color: #fafafc;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+body.dark-mode .messenger-online-dot {
+  background: #22e265;
+  border-color: #232326;
+}
+body.dark-mode .messenger-lastmsg {
+  color: #babfc9;
+}
+body.dark-mode .messenger-msg-meta {
+  color: #aaaeb5;
+}
+body.dark-mode .messenger-date,
+body.dark-mode .messenger-time {
+  color: #babfc9;
+}
+body.dark-mode .messenger-badge {
+  background: #36393f;
+  color: #fff;
+}
+body.dark-mode .messenger-content {
+  background: #1a1b1e;
+  border-radius: 0 17px 17px 0;
+}
+body.dark-mode .messenger-header {
+  border-bottom: 1.7px solid #222326;
+}
+body.dark-mode .messenger-header-avatar {
+  background: #202224;
+}
+body.dark-mode .messenger-header-username {
+  color: #ececec;
+}
+body.dark-mode .messenger-header-status {
+  color: #22e265;
+}
+body.dark-mode .messenger-messages {
+  background: #131415;
+  color: #ececec;
+  margin-bottom: 10px;
+}
+body.dark-mode .messenger-message {
+  box-shadow: 0 3px 14px 0 #0004;
+}
+body.dark-mode .messenger-message.mine {
+  align-self: flex-end;
+  background: linear-gradient(93deg, #212224 70%, #27282b 100%);
+  color: #fff;
+  border-bottom-right-radius: 7px;
+  font-weight: 500;
+}
+body.dark-mode .messenger-message.theirs {
+  align-self: flex-start;
+  background: #18191b;
+  color: #d0d0d0;
+  border-bottom-left-radius: 7px;
+}
+body.dark-mode .messenger-message-time {
+  color: #888c93;
+  font-size: 0.96rem;
+}
+body.dark-mode .messenger-form {
+  background: #18191b;
+  border-top: 1.3px solid #232326;
+}
+body.dark-mode .messenger-form input {
+  background: #151618;
+  color: #ececec;
+  border-color: #232326;
+}
+body.dark-mode .messenger-form input:focus {
+  border-color: #babfc9;
+}
+body.dark-mode .messenger-form button {
+  background: #212224;
+  color: #ececec;
+  font-weight: 600;
+  box-shadow: 0 2px 12px #0004;
+  border: 1.2px solid #222326;
+}
+body.dark-mode .messenger-form button:hover {
+  background: #232326;
+  color: #fff;
+  border-color: #444;
+}
+
+/* === ÇEVRİMİÇİ KULLANICILAR (ONLINE USERS) === */
+body.dark-mode .online-users {
+  background-color: #18191b; /* Koyu siyah/gri ton */
+  box-shadow: 0 2px 14px 0 #000c; /* Hafif siyah gölge */
+  color: #ececec; /* Açık gri/metin rengi */
+}
+
+body.dark-mode .online-users h3 {
+  color: #ececec; /* Başlık açık renk */
+}
+
+body.dark-mode .online-users ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+body.dark-mode .online-users li {
+  border-bottom: 1px solid #232326;
+  color: #babfc9;
+}
+
+body.dark-mode .online-users li:last-child {
+  border-bottom: none;
+}
+
+body.dark-mode .online-users .online-user-avatar {
+  filter: brightness(1);
+}
+
+/* PostPage*/
+body.dark-mode .forum-content-row {
+  background: transparent;
+}
+
+body.dark-mode .forum-main-col {
+  background: transparent;
+}
+
+/* Forum Card ve Post/Comment Satırı */
+body.dark-mode .forum-card {
+  background: transparent;
+}
+body.dark-mode .post-user-row,
+body.dark-mode .comment-user-row {
+  background: #22262e;
+  border-radius: 11px;
+  margin-bottom: 32px;
+  box-shadow: 0 2px 14px #0006;
+  color: #e0e6f3;
+}
+
+body.dark-mode .user-card {
+  background: #18191b;
+  color: #e0e6f3;
+  border-radius: 10px 0 0 10px;
+}
+body.dark-mode .user-avatar-img,
+body.dark-mode .comment-avatar {
+  background: #232631;
+  border-color: #3451a8;
+}
+
+body.dark-mode .user-nick,
+body.dark-mode .user-info,
+body.dark-mode .user-info-item {
+  color: #c6cee1;
+}
+
+/* Post İç Kutu */
+body.dark-mode .post-main-box {
+  background: #22262e;
+  color: #e0e6f3;
+  border-radius: 0 10px 10px 0;
+}
+body.dark-mode .post-title,
+body.dark-mode .post-content-txt {
+  color: #f0f3ff;
+}
+body.dark-mode .post-meta {
+  color: #9ba7c3;
+}
+body.dark-mode .post-meta .author {
+  color: #81a8f7;
+}
+body.dark-mode .post-meta .date {
+  color: #8ea0cb;
+}
+
+/* Yorum Kutusu Ana Alan */
+body.dark-mode .forum-comments-section h3 {
+  color: #7ca2ff;
+}
+body.dark-mode .comment-main-box {
+  background: transparent;
+  color: #e0e6f3;
+}
+body.dark-mode .comment-meta {
+  color: #93a4c0;
+}
+body.dark-mode .comment-meta .author {
+  color: #81a8f7;
+}
+body.dark-mode .comment-meta .date {
+  color: #8ea0cb;
+}
+body.dark-mode .comment-text {
+  color: #d9def4;
+}
+
+/* Yorum Yaz Kutusu */
+body.dark-mode .comment-box-row {
+  background: #18191b;
+  color: #e0e6f3;
+  border-radius: 8px;
+  box-shadow: 0 2px 14px #000a;
+  border-color: #102d9a;
+}
+body.dark-mode .comment-user-col {
+  border-right: 1px solid #2d3240;
+}
+body.dark-mode .comment-user-nick {
+  color: #c6cee1;
+}
+body.dark-mode .comment-input-col {
+  color: #e0e6f3;
+}
+body.dark-mode .comment-textarea,
+body.dark-mode .textarea {
+  background: #22262e;
+  color: #e0e6f3;
+  border-color: #37486b;
+}
+body.dark-mode .comment-textarea::placeholder,
+body.dark-mode .textarea::placeholder {
+  color: #7b8db3;
+}
+
+/* Dosya Ekle Butonu */
+body.dark-mode .file-btn {
+  background: #22252d;
+  color: #81a8f7;
+  border-color: #37486b;
+}
+body.dark-mode .file-btn:hover {
+  background: #334466;
+  border-color: #4a69d8;
+}
+
+/* Gönder Butonu */
+body.dark-mode .submit-btn {
+  background: linear-gradient(90deg, #4a6bdc 0%, #3852bd 100%);
+  color: #f0f3ff;
+  box-shadow: 0 4px 24px #2d54d630, 0 1.5px 4px #1f3f8a40;
+}
+body.dark-mode .submit-btn:hover {
+  background: linear-gradient(90deg, #5372e1 0%, #2c449f 100%);
+  box-shadow: 0 6px 32px #1f3f8a40, 0 1.5px 6px #1b33783a;
+}
+
+/* Benzer Konular Kutusu */
+body.dark-mode .similar-topics {
+  background-color: #18191b;
+  color: #cbd4f7;
+  box-shadow: 0 3px 12px #0009;
+}
+
+/* Sidebar */
+body.dark-mode .sidebar {
+  background: #18191b;
+  color: #e0e6f3;
+  box-shadow: 0 2px 14px 0 #000a;
+}
+
+/* Benzer Konular Listesi */
+body.dark-mode .forum-topic-row {
+  background-color: #22262e;
+  color: #e0e6f3;
+  border-radius: 8px;
+  padding: 12px 15px;
+  margin-bottom: 11px;
+  box-shadow: 0 2px 10px #0006;
+}
+body.dark-mode .forum-topic-title {
+  color: #c9cdf9;
+}
+body.dark-mode .forum-topic-title:hover {
+  color: #7a89ff;
+}
+
+/* Forum İstatistik */
+body.dark-mode .forum-stats {
+  color: #e8eaf0;
+}
+body.dark-mode .forum-stats h4 {
+  color: #bfc4ce;
+  border-color: #353842;
+}
+body.dark-mode .forum-stats-row span:first-child {
+  color: #abb1bf;
+}
+body.dark-mode .forum-stats-last-user {
+  color: #7eb6f9;
+}
+
+/* --- LIGHT MODE --- */
+body:not(.dark-mode) .forum-stats,
+body.light-mode .forum-stats {
+  background: #f7faff;
+  color: #232a33;
+  border-color: #e3e8f0;
+}
+body:not(.dark-mode) .forum-stats h4,
+body.light-mode .forum-stats h4 {
+  color: #1760bf;
+  border-color: #bdd7f2;
+}
+body:not(.dark-mode) .forum-stats-row span:first-child,
+body.light-mode .forum-stats-row span:first-child {
+  color: #43639a;
+}
+body:not(.dark-mode) .forum-stats-last-user,
+body.light-mode .forum-stats-last-user {
+  color: #1760bf;
+}
+
+/* Düzenle */
+body.dark-mode .edit-title-input,
+body.dark-mode .edit-content-input {
+  background: #171d2a;
+  border-color: #232a40;
+  color: #e6e9f3;
+}
+body.dark-mode .edit-title-input:focus,
+body.dark-mode .edit-content-input:focus {
+  border-color: #3D9DF2;
+  background: #222736;
+}
+
+body.dark-mode .save-btn {
+  background: #1760BF;
+  color: #e6e9f3;
+}
+body.dark-mode .save-btn:hover {
+  background: #3D9DF2;
+}
+body.dark-mode .cancel-btn {
+  background: #232a40;
+  color: #c2cadf;
+}
+body.dark-mode .cancel-btn:hover {
+  background: #191e2b;
+}
+body.dark-mode .edit-meta-bar {
+  color: #e3eaf9;
+}
+body.dark-mode .edit-meta-bar .author {
+  color: #3D9DF2;
+}
+body.dark-mode .edit-meta-bar .date {
+  color: #a4aec7;
+}
+
+/* Account Details */
+body.dark-mode .account-page-outer {
+  color: #ececec !important;
+}
+body.dark-mode .account-header h2 {
+  color: #dbeafe;
+}
+body.dark-mode .account-desc {
+  color: #889bbc;
+}
+body.dark-mode .account-sidebar {
+  background: #191b20;
+  box-shadow: 0 2px 18px 0 #000b;
+}
+body.dark-mode .sidebar-item {
+  color: #b6c6f6;
+  background: none;
+}
+body.dark-mode .sidebar-item.active, 
+body.dark-mode .sidebar-item:hover {
+  background: #23262b;
+  color: #5cc8fa;
+  border-left: 4px solid #3d9df2;
+}
+
+body.dark-mode .account-main {
+  background: #18191b;
+  color: #ececec;
+  box-shadow: 0 6px 32px 0 #0008;
+}
+body.dark-mode .profile-photo {
+  border: 3px solid #3d9df2;
+  background: #23252b;
+}
+body.dark-mode .photo-upload-btn {
+  background: #3d9df2;
+  color: #fff;
+  border: 2.5px solid #18191b;
+}
+body.dark-mode .photo-upload-btn:hover {
+  background: #1760bf;
+}
+body.dark-mode .photo-title {
+  color: #ececec;
+}
+body.dark-mode .photo-label {
+  color: #52c5f2;
+}
+body.dark-mode .account-form-row label {
+  color: #b6c6f6;
+}
+body.dark-mode .account-form-row input,
+body.dark-mode .account-form-row textarea {
+  background: #23252b;
+  color: #ececec;
+  border: 1.4px solid #222326;
+}
+body.dark-mode .account-form-row input:focus,
+body.dark-mode .account-form-row textarea:focus {
+  border-color: #3d9df2;
+  background: #23262b;
+}
+body.dark-mode .form-error {
+  background: #3b1420;
+  color: #ff848a;
+}
+body.dark-mode .form-success {
+  background: #19362b;
+  color: #6fffc5;
+}
+body.dark-mode .account-save-btn {
+  background: linear-gradient(90deg, #0742f2 0%, #3d9df2 100%);
+  color: #fff;
+  box-shadow: 0 1px 8px 0 #05226488;
+}
+body.dark-mode .profile-main-title {
+  color: #dbeafe;
+}
+body.dark-mode .profile-main-desc {
+  color: #889bbc;
+}
+body.dark-mode .password-rules-box {
+  background: #1d2130;
+  border: 1px solid #252a45;
+  color: #e9e29a;
+}
+body.dark-mode .password-rules-title {
+  color: #ffe066;
+}
+body.dark-mode .input-eye {
+  color: #3d9df2;
+}
+body.dark-mode .profile-form-grid,
+body.dark-mode .profile-col {
+  color: #c8dbfa;
+}
+body.dark-mode .account-form-row input::placeholder,
+body.dark-mode .account-form-row textarea::placeholder {
+  color: #6e88b3;
+  opacity: 1;
+}
+
+/* Weather */
+body.dark-mode .weather-bar-marquee {
+  background: #23262b;
+  color: #ececec;
+  border-bottom: 1.5px solid #23252b;
+}
+
+/* Footer */
+body.dark-mode .footer-modern {
+  background: #18191b;
+  color: #C8D0E7;
+  border-top: 1.5px solid #23252b;
+  box-shadow: 0 4px 18px 0 #1112182c;
+}
+
+body.dark-mode .footer-modern .footer-menu a {
+  color: #3D9DF2;
+}
+body.dark-mode .footer-modern .footer-menu a:hover {
+  color: #fff;
+  background: #0742F2;
+}
+
+body.dark-mode .footer-modern .footer-social-modern a {
+  background: #23262b;
+  color: #c6d3e8;
+}
+body.dark-mode .footer-modern .footer-social-modern a:hover {
+  background: #3D9DF2;
+  color: #fff;
+  opacity: 1;
+}
+
+body.dark-mode .footer-modern .footer-lang-btn {
+  color: #b7c6ec;
+}
+body.dark-mode .footer-modern .footer-lang-btn.active,
+body.dark-mode .footer-modern .footer-lang-btn:hover {
+  background: #0742F2;
+  color: #fff;
+}
+
+body.dark-mode .footer-modern .footer-row-2 {
+  opacity: 0.83;
+  color: #b7c7df;
+}
+body.dark-mode .footer-modern .footer-powered b,
+body.dark-mode .footer-modern .footer-dev-note b {
+  color: #3D9DF2;
+}
+
+/* LegalPage */
+body.dark-mode .legalpage-container {
+  background: #181a20;
+  box-shadow: 0 4px 28px 0 #0c0d1190;
+}
+
+body.dark-mode .legalpage-sidebar {
+  background: #21232A;
+  border-right: 2px solid #23252b;
+}
+body.dark-mode .legalpage-tab-btn {
+  color: #C8D0E7;
+  background: none;
+}
+body.dark-mode .legalpage-tab-btn.active,
+body.dark-mode .legalpage-tab-btn:hover {
+  background: #23252b;
+  color: #3D9DF2;
+  border-left: 3.5px solid #0742F2;
+}
+body.dark-mode .legalpage-content {
+  background: #181A20;
+  color: #e0e8f8;
+}
+body.dark-mode .legalpage-content h3 {
+  color: #3D9DF2;
+}
+body.dark-mode .legalpage-content a {
+  color: #3D9DF2;
+}
+body.dark-mode .legalpage-content a:hover {
+  color: #52C5F2;
+}
+
+/* Breadcrumb */
+body.dark-mode .breadcrumb {
+  background: #18191b;
+  color: #c8d0e7;
+  box-shadow: 0 2px 10px #0002;
+}
+
+body.dark-mode .breadcrumb a {
+  color: #3d9df2;
+}
+body.dark-mode .breadcrumb a:hover {
+  color: #74b9fa;
+}
+
+body.dark-mode .breadcrumb span {
+  color: #7a8fff;
+}
+
+/* === MESAJLAR === */
+body.dark-mode .profile-messages-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 22px;
+}
+
+body.dark-mode .profile-message-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  background: #0606067a;
+  border-radius: 18px;
+  padding: 18px 24px;
+  box-shadow: 0 2px 18px #06102144;
+  text-decoration: none;
+  color: #dde4fa;
+  transition: box-shadow 0.18s, transform 0.13s;
+  cursor: pointer;
+  border: none;
+}
+
+body.dark-mode .profile-message-card:hover {
+  background: rgba(0, 0, 0, 0.096);
+  box-shadow: 0 4px 28px #00000093, 0 2px 12px #0007;
+  transform: translateY(-2px) scale(1.012);
+}
+
+body.dark-mode .profile-message-card-avatar img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2.5px solid #3d9df244;
+  background: #22293b;
+}
+
+body.dark-mode .profile-message-card-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+body.dark-mode .profile-message-card-title {
+  font-size: 19px;
+  font-weight: bold;
+  color: #3d9df2;
+  margin-bottom: 4px;
+  line-height: 1.19;
+}
+
+body.dark-mode .profile-message-card-desc {
+  font-size: 16px;
+  color: #dde4fa;
+  margin-bottom: 7px;
+}
+
+body.dark-mode .profile-message-card-meta {
+  font-size: 13.5px;
+  color: #8ba2c8;
+  opacity: 0.82;
+  margin-top: 2px;
+}
+
+body.dark-mode .profile-message-card-post-title {
+  color: #52c5f2;
+  font-weight: 500;
+}
+
+body.dark-mode .profile-message-card-meta i {
+  color: #3d9df2;
+}
+
+/* Katagori */
+body.dark-mode .profile-category-card {
+  background: #0606067a;
+  border-radius: 13px;
+  padding: 18px 24px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 12px #06102144;
+}
+
+body.dark-mode .profile-category-name {
+  color: #3d9df2;
+}
+
+body.dark-mode .profile-category-stats {
+  color: #b8cff7;
+}
+
+body.dark-mode .profile-category-stats b {
+  color: #dde4fa;
+}
+
+/* Etkinlikler */
+body.dark-mode .activity-card {
+  background: #0606067a;
+  box-shadow: 0 2px 12px #06102133;
+}
+body.dark-mode .activity-avatar {
+  border: 2px solid #232840;
+}
+body.dark-mode .activity-main {
+  color: #3d9df2;
+}
+body.dark-mode .activity-link {
+  color: #3d9df2;
+}
+body.dark-mode .activity-link:hover {
+  color: #52c5f2;
+}
+body.dark-mode .activity-category {
+  color: #52c5f2;
+}
+body.dark-mode .activity-username {
+  color: #dde4fa;
+}
+body.dark-mode .activity-excerpt {
+  color: #dde4fa;
+  opacity: 0.86;
+}
+body.dark-mode .activity-date {
+  color: #8ba2c8;
+}
+
+/* Hakkında */
+body.dark-mode .profile-about-tab {
+  background: #0606067a;
+  border-radius: 12px;
+  color: #dde4fa;
+  border: none;
+  box-shadow: 0 2px 12px #06102122;
+}
+
+body.dark-mode .profile-about-row {
+  border-bottom: 1px solid #232840;
+}
+
+body.dark-mode .profile-about-col {
+  color: #ececec;
+}
+
+body.dark-mode .profile-about-col span:first-child {
+  color: #ececec;
+}
+
+body.dark-mode .profile-about-col span:last-child {
+  color: #b8cff7;
+}
+
+body.dark-mode .about-link {
+  color: #52c5f2;
+}
+
+body.dark-mode .about-link:hover {
+  color: #3d9df2;
+}
+
+body.dark-mode .profile-about-row:last-child {
+  border: none;
+}
+
+body.dark-mode hr {
+  border: none;
+  border-top: 1.5px solid #232840;
+  margin: 18px 0 12px 0;
+}
+
+body.dark-mode .profile-about-tab .profile-about-col {
+  opacity: 0.98;
+}
+
+/* Profil Mesajları */
+body.dark-mode .profile-messages-tab {
+  background: transparent;
+}
+
+body.dark-mode .profile-message-box {
+  background: transparent;
+  border-bottom: 1px solid #232840;
+}
+
+body.dark-mode .profile-message-avatar {
+  background: #232840;
+  border: 2.5px solid #3d9df244;
+  box-shadow: 0 2px 8px #0002;
+}
+
+body.dark-mode .profile-message-input {
+  background: #0606067a;
+  border: 1px solid #000;
+  color: #dde4fa;
+  transition: border 0.18s;
+}
+body.dark-mode .profile-message-input:focus {
+  border-color: #3d9df2;
+  background: #20242e;
+  color: #dde4fa;
+}
+
+body.dark-mode .profile-message-input:disabled {
+  background: #232840;
+  color: #7e8ba9;
+}
+
+body.dark-mode .profile-message-send {
+  background: linear-gradient(90deg, #3d9df2 70%, #52c5f2 100%);
+  color: #dde4fa;
+  box-shadow: 0 2px 10px #0742f211;
+}
+body.dark-mode .profile-message-send:disabled {
+  background: #293652;
+  color: #7e8ba9;
+  opacity: 0.6;
+}
+
+body.dark-mode .profile-message-item {
+  background: #0606067a;
+  border-radius: 13px;
+  box-shadow: 0 2px 10px #06102122;
+  color: #dde4fa;
+}
+
+body.dark-mode .profile-message-author {
+  color: #3d9df2;
+}
+
+body.dark-mode .profile-message-date {
+  color: #a3b7d4;
+}
+
+body.dark-mode .profile-message-text {
+  color: #dde4fa;
+}
+body.dark-mode .profile-message-error {
+  color: #f97c8b;
+  background: #2a2028;
+}
+body.dark-mode .profile-message-empty {
+  color: #b8cff7;
+}
+
+/* Rapor et - Düzenle - Sil */
+body.dark-mode .profile-message-actions {
+  display: flex;
+  gap: 18px;
+  margin-top: 8px;
+  margin-bottom: 3px;
+  opacity: 0.68;
+}
+
+body.dark-mode .profile-message-actions button,
+body.dark-mode .profile-message-actions a {
+  background: none;
+  border: none;
+  color: #b8cff7;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0 4px 0 0;
+  font-family: inherit;
+  font-weight: 500;
+  opacity: 0.87;
+  transition: color 0.18s, opacity 0.18s, text-decoration 0.18s;
+  text-decoration: none;
+  outline: none;
+}
+
+body.dark-mode .profile-message-actions button:hover,
+body.dark-mode .profile-message-actions a:hover {
+  color: #3d9df2;
+  opacity: 1;
+  text-decoration: none;
+}
+
+body.dark-mode .profile-message-actions .delete {
+  color: #f77;
+}
+body.dark-mode .profile-message-actions .delete:hover {
+  color: #ff3241;
+}
+
+/* === Kategori Tablo ve Liste === */
+body.dark-mode .category-header h2 {
+  color: #e6e9f3;
+}
+
+body.dark-mode .category-desc {
+  color: #8c95b4;
+}
+
+body.dark-mode .category-posts-table {
+  background: #23252b;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px #0008;
+  overflow: hidden;
+}
+
+/* Tablo başlık satırı */
+body.dark-mode .category-posts-header {
+  background: #20232a;
+  color: #82aaff;
+  font-weight: 600;
+  border-bottom: 1.5px solid #262a34;
+}
+
+/* Satırlar */
+body.dark-mode .category-posts-row {
+  color: #e6e9f3;
+  background: transparent;
+  border-bottom: 1px solid #252942;
+  transition: background 0.13s;
+}
+
+/* Hover */
+body.dark-mode .category-posts-row:hover {
+  background: #29314a;
+}
+
+/* No posts */
+body.dark-mode .category-no-posts {
+  color: #6979a9;
+  background: transparent;
+}
+
+/* Bağlantılar */
+body.dark-mode .category-posts-row a {
+  color: #68a4ff;
+  text-decoration: none;
+  transition: color 0.18s;
+}
+body.dark-mode .category-posts-row a:hover {
+  color: #b1caff;
+  text-decoration: underline;
+}
+
+/* Report Modal */
+body.dark-mode .report-modal {
+  background: #161d2a;
+  color: #e6e9f3;
+  box-shadow: 0 4px 44px 0 #000b, 0 0 0 2px #1760BF;
+}
+body.dark-mode .report-modal h4 {
+  color: #3D9DF2;
+}
+body.dark-mode .report-modal select,
+body.dark-mode .report-modal textarea {
+  background: #191e2b;
+  color: #e8eef7;
+  border-color: #232a40;
+}
+body.dark-mode .report-modal select:focus,
+body.dark-mode .report-modal textarea:focus {
+  border-color: #3D9DF2;
+}
+body.dark-mode .report-modal-error {
+  color: #f48989;
+  background: #271d23;
+}
+body.dark-mode .report-modal-actions button {
+  background: #1b2331;
+  color: #3D9DF2;
+}
+body.dark-mode .report-modal-actions button:last-child {
+  background: #3D9DF2;
+  color: #101722;
+}
+body.dark-mode .profile-message-actions .report:hover {
+  background: #31222c;
+  color: #ff4b6d;
+}
+body.dark-mode .report-modal-backdrop {
+  backdrop-filter: blur(3.5px);
+  background: rgba(16,18,32,0.43);
+}
+
+/* Forgot Password */
+body.dark-mode .forgot-form,
+body.dark-mode .forgot-success {
+  background: transparent;
+}
+
+body.dark-mode .forgot-form h2,
+body.dark-mode .forgot-form .login-title,
+body.dark-mode .forgot-success b {
+  color: #fff;
+}
+
+body.dark-mode .forgot-form input[type="text"],
+body.dark-mode .forgot-form input[type="password"],
+body.dark-mode .forgot-form input[type="email"] {
+  background: #0606067a;
+  color: #e9e9f3;
+  border-color: #314469;
+}
+body.dark-mode .forgot-form input:focus {
+  border-color: #fff;
+  background: #06060623;
+}
+
+body.dark-mode .forgot-form .login-btn,
+body.dark-mode .forgot-success .login-btn {
+  background: linear-gradient(90deg,#0942a8 0%,#1f7bd1 100%);
+  color: #e9e9f3;
+  box-shadow: 0 2px 8px #09395e33;
+}
+
+body.dark-mode .forgot-form .login-btn:hover,
+body.dark-mode .forgot-success .login-btn:hover {
+  filter: brightness(1.11);
+}
+
+body.dark-mode .forgot-form .form-message.success {
+  color: #3ee2ad;
+  background: #192e26;
+}
+
+body.dark-mode .forgot-form .form-message.error {
+  color: #ff6677;
+  background: #2c1521;
+}
+
+body.dark-mode .forgot-success b {
+  color: #3d9df2;
+}
+
+/* SearchPage */
+body.dark-mode .search-sidebar {
+  background: #222733;
+  color: #bacff5;
+  box-shadow: 0 2px 14px #0a224c33;
+  border: 1.3px solid #23293a;
+}
+
+body.dark-mode .search-title {
+  color: #4c91f9;
+}
+
+body.dark-mode .search-result-item {
+  background: #0606067a;
+  border: 1.3px solid #3d9df233;
+  box-shadow: 0 1px 9px #2562e808;
+}
+
+body.dark-mode .search-result-item:hover {
+  box-shadow: 0 4px 16px #2463d725;
+  border-color: #1760bf;
+  background: #273243;
+}
+
+body.dark-mode .search-result-title {
+  color: #52c5f2;
+}
+
+body.dark-mode .search-result-desc {
+  color: #cbe3fd;
+}
+body.dark-mode .search-result-date {
+  color: #91aad7;
+}
+
+body.dark-mode .search-no-results {
+  background: #31171a;
+  color: #ff6262;
+}
+
+
+/* HomePage */
+body.dark-mode .messages-table-visual {
+  border-top: 1.7px solid #252c36;
+}
+
+body.dark-mode .row-visual {
+  background: #1a1d22;
+  border-bottom: 1px solid #242a32;
+  color: #dee3ec;
+}
+
+body.dark-mode .row-visual.header {
+  color: #c4cef0;
+  background: #23262d;
+  border-bottom: 2px solid #2c3646;
+}
+
+body.dark-mode .topic-link {
+  color: #52a7f8;
+}
+body.dark-mode .topic-link:hover {
+  color: #8bc5ff;
+}
+
+body.dark-mode .top-panel-avatar {
+  background: #21252d;
+  border: 1.4px solid #304368;
+}
+
+body.dark-mode .top-panel-username {
+  color: #3d9df2;
+}
+
+/* MembersPage */
+body.dark-mode .member-sidebar,
+body.dark-mode .member-card,
+body.dark-mode .members-table {
+  background: #18191b !important;
+  color: #ececec;
+  box-shadow: 0 2px 16px #0003;
+}
+
+body.dark-mode .sidebar-section > b,
+body.dark-mode .member-card-title,
+body.dark-mode .members-table th {
+  color: #53a4ff;
+}
+
+body.dark-mode .sidebar-menu li.active,
+body.dark-mode .sidebar-menu li:hover,
+body.dark-mode .search-dropdown li:hover {
+  background: #25406d;
+  color: #53a4ff;
+}
+
+body.dark-mode .sidebar-menu li {
+  color: #ececec;
+}
+
+body.dark-mode .member-search-input {
+  background: #20232a;
+  color: #e2e6ef;
+  border: 1.5px solid #364364;
+}
+
+body.dark-mode .member-search-input:focus {
+  border-color: #3d9df2;
+}
+
+body.dark-mode .new-member-avatar {
+  background: #283652;
+  color: #53a4ff;
+}
+
+body.dark-mode .new-member-avatar img {
+  background: #23252b;
+}
+
+body.dark-mode .member-avatar,
+body.dark-mode .members-avatar {
+  background: #222a35;
+  border: 1.2px solid #3054a2;
+}
+
+body.dark-mode .member-card li,
+body.dark-mode .members-table th,
+body.dark-mode .members-table td {
+  border-bottom: 1px solid #23304a;
+}
+
+body.dark-mode .more-btn {
+  background: #212d42;
+  color: #53a4ff;
+}
+body.dark-mode .more-btn:hover {
+  background: #1d2634;
+}
+
+body.dark-mode .search-dropdown {
+  background: #20232b;
+  color: #e7eaf4;
+  box-shadow: 0 6px 22px #141826b6, 0 2px 7px #2270c008;
+  border: 1.3px solid #323849;
+}
+
+body.dark-mode .search-dropdown li {
+  background: none;
+  color: #dbe2f4;
+  border-bottom: 1px solid #252b39;
+}
+
+body.dark-mode .search-dropdown li:hover {
+  background: #232c42;
+  color: #3d9df2;
+}
+
+body.dark-mode .search-dropdown img {
+  background: #313d4f;
+  border: 1.2px solid #37415a;
+}
+
+body.dark-mode .members-table th {
+  background: #212838;
+}
+
+body.dark-mode .forum-top-panel .tabs .tab {
+  background: #232c38;
+  color: #d9e3fc;
+}
+body.dark-mode .forum-top-panel .tabs .tab.active,
+body.dark-mode .forum-top-panel .tabs .tab:hover {
+  background: #2d3653;
+  color: #3d9df2;
+}
+body.dark-mode .forum-top-panel .new-topic-btn {
+  background: linear-gradient(90deg, #202a56 50%, #2460b8 100%);
+  color: #eaf1ff;
+  box-shadow: 0 2px 11px #09305e44;
+}
+body.dark-mode .forum-top-panel .new-topic-btn:hover {
+  background: #0742F2;
+  color: #fff;
+}
+
+/* NewPostPage */
+body.dark-mode .new-post-page {
+  background: #18191b;
+  box-shadow: 0 8px 28px #09102826;
+}
+body.dark-mode .new-post-title {
+  color: #cecece;
+}
+body.dark-mode .new-form-group label {
+  color: #cecece;
+}
+body.dark-mode .new-form-group input[type="text"],
+body.dark-mode .new-form-group select {
+  background: #0606067a;
+  color: #e9eff8;
+  border-color: #385194;
+}
+body.dark-mode .new-form-group input[type="text"]:focus,
+body.dark-mode .new-form-group select:focus {
+  border-color: #0606067a;
+}
+body.dark-mode .tag-input-box {
+  background: none;
+}
+body.dark-mode .tag {
+  background: #385194;
+  color: #e9f5ff;
+}
+body.dark-mode .tag button {
+  color: #ff7999;
+}
+body.dark-mode .tag-input {
+  color: #e8ebfa;
+}
+body.dark-mode .file-drop-area {
+  background: #0606067a;
+  border-color: #4461a1;
+}
+body.dark-mode .file-btn {
+  background: #3d9df2;
+  color: #fff;
+}
+body.dark-mode .file-btn:hover {
+  background: #1760bf;
+}
+body.dark-mode .file-list {
+  color: #8da8e0;
+}
+body.dark-mode .file-chip {
+  background: #253158;
+  color: #d6e5fa;
+}
+body.dark-mode .file-chip button {
+  color: #f06c9a;
+}
+body.dark-mode .new-post-btn {
+  background: linear-gradient(90deg, #0742f2 80%, #3d9df2 100%);
+  color: #fff;
+}
+body.dark-mode .new-post-btn:hover {
+  background: linear-gradient(90deg, #185dc7 80%, #195ab7 100%);
+}
+
+body.dark-mode .modal-box {
+  background-color: #1E222A;
+  color: #eee;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.8);
+}
+
+body.dark-mode .modal-close-btn {
+  background-color: #1760BF;
+  box-shadow: 0 5px 15px rgba(23, 96, 191, 0.7);
+  border-radius: 50%; 
+  width: 40px;         
+  height: 40px;       
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+body.dark-mode .modal-close-btn:hover {
+  background-color: #0742F2;
+}
+
+/* Quill dark */
+body.dark-mode .ql-container {
+  background: #0606067a;
+  border: 1.5px solid #385194;
+  color: #e9ecf4;
+}
+body.dark-mode .ql-toolbar {
+  background: #0606067a;
+  border-radius: 9px 9px 0 0;
+  border: 1.5px solid #385194;
+  border-bottom: none;
+}
+body.dark-mode .ql-editor {
+  color: #e8ebfa;
+  background: transparent;
+}
+body.dark-mode .ql-editor::before {
+  color: #8993a9;
+}
+
+/* UserPreviewModal */
+body.dark-mode .user-modal-card {
+  background: #151c28;
+  color: #e8eaf1;
+  border: 1.5px solid #22324a;
+  box-shadow: 0 7px 32px #0007;
+}
+body.dark-mode .user-modal-card::before {
+  border-color: transparent transparent #151c28 transparent;
+}
+body.dark-mode .user-modal-close {
+  background: #1e283d; 
+  color: #fff;
+}
+body.dark-mode .user-modal-close:hover { 
+  background: #2a3955; 
+  color: #90c7fc;
+}
+body.dark-mode .user-modal-avatar {
+  border-color: #232a38;
+  background: #1c2533;
+}
+body.dark-mode .user-modal-username { 
+  color: #4dc4ff; 
+}
+body.dark-mode .user-modal-role {
+  background: #23324d;
+  color: #a7e8fe;
+  border: 1.1px solid #22324a;
+}
+body.dark-mode .user-modal-info { 
+  color: #bddcff; 
+}
+body.dark-mode .user-modal-join {
+  color: #94b0df; 
+}
+body.dark-mode .user-modal-stats span { 
+  color: #bddcff; 
+}
+body.dark-mode .user-modal-stats b { 
+  color: #3d9df2; 
+}
+body.dark-mode .user-modal-btn {
+  background: #182233;
+  color: #3d9df2;
+  box-shadow: 0 2px 12px #0b1e3028;
+}
+body.dark-mode .btn-follow { 
+  background: #3d9df2; 
+  color: #fff; 
+}
+body.dark-mode .btn-follow:hover { 
+  background: #0742f2; 
+}
+
+body.dark-mode .btn-block { 
+  background: #c9373f; 
+  color: #fff; 
+}
+body.dark-mode .btn-block:hover { 
+  background: #a3262a; 
+}
+
+body.dark-mode .btn-dm {
+  background: #151c28;
+  color: #3d9df2;
+  border: 1.2px solid #23324d;
+}
+body.dark-mode .btn-dm:hover {
+  background: #3d9df2;
+  color: #fff;
+  border-color: #3d9df2;
+}
+
+/* ========================== ADMIN PAGE DARK MODE ========================== */
+
+body.dark-mode .admin-root {
+  color: #e2e8fa;
+  background: #151824;
+  border-top: 1.5px solid #232b42;
+  box-shadow: 0 4px 20px #0006;
+}
+body.dark-mode .admin-page-wrapper { background: none; }
+
+/* === SIDEBAR === */
+body.dark-mode .admin-sidebar {
+  background: #181d2b;
+  color: #e4eafe;
+}
+body.dark-mode .admin-logo { color: #e4eafe; }
+body.dark-mode .admin-logo-mini { color: #6b7cad; }
+body.dark-mode .admin-sidebar-item {
+  color: #bec8e6;
+}
+body.dark-mode .admin-sidebar-item.active {
+  background: #21295a;
+  border-left: 4px solid #3d9df2;
+}
+body.dark-mode .admin-sidebar-item:hover {
+  background: #20243b;
+  color: #fff;
+}
+body.dark-mode .admin-sidebar-icon { color: #74aaff; }
+
+/* === MAIN === */
+body.dark-mode .admin-main {
+  background: #171d2a;
+}
+body.dark-mode .admin-title { color: #e3e9fa; }
+body.dark-mode .admin-subtitle { color: #8690b0; }
+
+/* === STATS CARDS === */
+body.dark-mode .admin-statcard {
+  background: #23283b;
+  box-shadow: 0 2px 18px #0a152920;
+}
+body.dark-mode .admin-statcard-label { color: #aac8fd; }
+body.dark-mode .admin-statcard-value { color: #fff; }
+body.dark-mode .admin-statcard-rate { color: #38e0ab; }
+body.dark-mode .admin-statcard-rate.negative { color: #ff8188; }
+
+/* === BOTTOM ROW / SIDEBOXES === */
+body.dark-mode .admin-activities,
+body.dark-mode .admin-sidebox {
+  background: #22273a;
+  box-shadow: 0 2px 14px #222a4233;
+}
+body.dark-mode .admin-activities-title,
+body.dark-mode .admin-sidebox-title {
+  color: #e2e8fa;
+}
+body.dark-mode .admin-activity-avatar {
+  background: #253a5b;
+  color: #74aaff;
+}
+body.dark-mode .admin-activity-user { color: #e7ebf7; }
+body.dark-mode .admin-activity-topic { color: #55a7ff; }
+body.dark-mode .admin-activity-time { color: #5d6e96; }
+
+/* === CATEGORY CARDS === */
+body.dark-mode .admin-category-card {
+  background: #20263b;
+  box-shadow: 0 4px 22px #0012;
+  border-top: 4px solid #2979ff;
+}
+body.dark-mode .admin-category-blocks {
+  background: #171d2a;
+}
+
+body.dark-mode .cat-stat-label,
+body.dark-mode .cat-stat-number {
+  color: #e2e8fa;
+}
+
+body.dark-mode .admin-category-title { color: #e2e8fa; }
+body.dark-mode .admin-category-desc { color: #93a6cc; }
+body.dark-mode .cat-visible {
+  color: #5ee575;
+  background: #182c1f;
+}
+body.dark-mode .cat-hidden {
+  background: #3c161a;
+  color: #ff7a7a;
+  box-shadow: 0 0 0 1px #602b2b;
+}
+body.dark-mode .admin-category-avatar {
+  background: #2266f5;
+}
+
+body.dark-mode .admin-category-eye-btn {
+  color: #2266f5;
+}
+
+/* === TABLE / USERS === */
+body.dark-mode .admin-users-table-wrap,
+body.dark-mode .admin-users-table,
+body.dark-mode .admin-users-table th,
+body.dark-mode .admin-users-table td {
+  background: #20263b !important;
+  color: #e4eafe;
+}
+body.dark-mode .admin-users-table th {
+  background: #1b2232;
+  color: #77a5f9;
+}
+body.dark-mode .admin-users-table tr:not(:last-child) {
+  border-bottom: 1.5px solid #1d2438;
+}
+body.dark-mode .admin-users-table input[type="checkbox"] {
+  accent-color: #2979ff;
+}
+body.dark-mode .admin-user-avatar { background: #2a3168; color: #aad0ff; }
+body.dark-mode .admin-user-mail { color: #8da7ce; }
+body.dark-mode .role-admin { background: #3c3561; color: #c9aaff; }
+body.dark-mode .role-user { background: #232a3a; color: #9cb4d2; }
+body.dark-mode .admin-status-active {
+  background: #23452f;
+  color: #5fe3a2;
+}
+body.dark-mode .admin-status-banned {
+  background: #3b1c23;
+  color: #e55774;
+}
+body.dark-mode .admin-table-btn {
+  color: #7290c6;
+}
+body.dark-mode .admin-table-btn:hover {
+  color: #4db1ff;
+  background: #1a2343;
+}
+
+/* === MODALS === */
+body.dark-mode .admin-filter-modal,
+body.dark-mode .admin-newuser-modal,
+body.dark-mode .admin-modal-bg,
+body.dark-mode .admin-modal-overlay {
+  background: rgba(17,24,39, 0.67);
+}
+body.dark-mode .admin-modal-content,
+body.dark-mode .admin-filter-modal-content,
+body.dark-mode .admin-newuser-modal-content,
+body.dark-mode .admin-modal,
+body.dark-mode .edit-category-modal,
+body.dark-mode .delete-category-modal,
+body.dark-mode .settings-category-modal {
+  background: #202740;
+  color: #e4eafe;
+  box-shadow: 0 12px 44px #012a;
+}
+
+body.dark-mode .admin-filter-header { color: #e6edff; }
+body.dark-mode .admin-filter-close { color: #8599b7; }
+body.dark-mode .admin-filter-close:hover { color: #e05768; }
+body.dark-mode .admin-form-error { color: #ff7575; }
+
+body.dark-mode .admin-newuser-form input,
+body.dark-mode .admin-newuser-form select,
+body.dark-mode .admin-modal-form input,
+body.dark-mode .admin-modal-form textarea,
+body.dark-mode .edit-input,
+body.dark-mode .edit-textarea,
+body.dark-mode .advanced-setting-input,
+body.dark-mode .advanced-setting-textarea,
+body.dark-mode .security-input-row input,
+body.dark-mode .email-input-group input[type="text"],
+body.dark-mode .email-input-group input[type="password"],
+body.dark-mode .email-input-group input[type="number"] {
+  background: #19213a;
+  color: #e4eafe;
+  border: 1.4px solid #334163;
+}
+body.dark-mode .admin-newuser-form input:focus,
+body.dark-mode .admin-newuser-form select:focus,
+body.dark-mode .admin-modal-form input:focus,
+body.dark-mode .admin-modal-form textarea:focus,
+body.dark-mode .edit-input:focus,
+body.dark-mode .edit-textarea:focus,
+body.dark-mode .advanced-setting-input:focus,
+body.dark-mode .advanced-setting-textarea:focus,
+body.dark-mode .security-input-row input:focus,
+body.dark-mode .email-input-group input:focus {
+  border-color: #3d9df2;
+  box-shadow: 0 0 8px #3d9df299;
+}
+
+body.dark-mode .admin-newuser-form button[type="submit"],
+body.dark-mode .admin-modal-btn,
+body.dark-mode .edit-btn.edit-save,
+body.dark-mode .settings-save-btn,
+body.dark-mode .security-save-btn,
+body.dark-mode .email-save-btn,
+body.dark-mode .notifications-save-btn,
+body.dark-mode .appearance-save-btn,
+body.dark-mode .advanced-save-btn {
+  background: linear-gradient(90deg, #1760bf 75%, #3d9df2 100%);
+  color: #fff;
+}
+body.dark-mode .edit-btn.edit-cancel,
+body.dark-mode .cancel-btn,
+body.dark-mode .settings-close-btn,
+body.dark-mode .delete-btn {
+  background: #232c3e;
+  color: #3d9df2;
+  border: 1.2px solid #2a395c;
+}
+body.dark-mode .edit-btn.edit-cancel:hover,
+body.dark-mode .cancel-btn:hover,
+body.dark-mode .settings-close-btn:hover,
+body.dark-mode .delete-btn:hover {
+  background: #232d42;
+  color: #ff5e63;
+}
+body.dark-mode .admin-modal-close { color: #8599b7; }
+body.dark-mode .admin-modal-close:hover { color: #f15c6a; }
+
+/* === POST TABLE === */
+body.dark-mode .admin-posts-table {
+  background: #20263b;
+  border-radius: 4px;
+}
+
+body.dark-mode .admin-table-wrapper {
+  background: #20263b;
+  border: 1.5px solid #253154;
+  box-shadow: 0 4px 22px #0004;
+  border-radius: 4px;
+}
+
+body.dark-mode .admin-posts-table th {
+  background: #191f31;
+  color: #8bc2ff;
+  border-bottom: 2px solid #232c42;
+}
+body.dark-mode .admin-posts-table td {
+  color: #d5e0f9;
+  border-bottom: 1px solid #232c42;
+}
+body.dark-mode .admin-posts-table tr:hover td {
+  background: #242d4a;
+  box-shadow: 0 3px 14px #012a;
+}
+body.dark-mode .admin-post-title { color: #88baff; }
+body.dark-mode .pin-icon { color: #74aaff; }
+body.dark-mode .flag-icon { color: #ff606c; }
+body.dark-mode .admin-post-author { color: #8ca7d6; }
+body.dark-mode .category-badge {
+  background: #253e5c;
+  color: #74aaff;
+}
+body.dark-mode .status-badge.status-live { background: #1d4532; color: #4be28f; }
+body.dark-mode .status-badge.status-draft { background: #292d3d; color: #7fa1c1; }
+body.dark-mode .status-badge.status-waiting { background: #372f15; color: #ffe680; }
+
+body.dark-mode .admin-post-comments,
+body.dark-mode .admin-post-views { color: #8ab9e6; }
+body.dark-mode .admin-post-date { color: #6d85b1; }
+
+/* === PAGINATION === */
+body.dark-mode .admin-pagination button {
+  background: #19213a;
+  color: #49a2fa;
+  border: 1.2px solid #232c42;
+}
+body.dark-mode .admin-pagination button:disabled {
+  background: #222940;
+  color: #667188;
+}
+body.dark-mode .admin-pagination span {
+  background: #3d9df2;
+  color: #fff;
+}
+
+/* === SEARCH INPUT === */
+body.dark-mode .admin-search,
+body.dark-mode .admin-filter-select {
+  border: 1.5px solid #23305a;
+  background: #232a44;
+  color: #e3ebfa;
+}
+body.dark-mode .admin-search:focus,
+body.dark-mode .admin-filter-select:focus {
+  border-color: #3d9df2;
+  background: #232e49;
+}
+
+/* === BUTTONS === */
+body.dark-mode .admin-btn-main { background: #3d9df2; color: #fff; }
+body.dark-mode .admin-btn-light {
+  background: #181d2b;
+  color: #3d9df2;
+  border: 1.3px solid #273366;
+}
+body.dark-mode .admin-btn-light:hover { background: #21284a; }
+
+/* === SETTINGS TABS & CARDS === */
+body.dark-mode .admin-settings-card,
+body.dark-mode .security-settings-card,
+body.dark-mode .email-settings-card,
+body.dark-mode .notifications-settings-card,
+body.dark-mode .appearance-settings-card,
+body.dark-mode .advanced-settings-card {
+  background: #20273b;
+  color: #e2e8fa;
+  box-shadow: 0 4px 30px #0013;
+}
+body.dark-mode .admin-settings-tab-btn {
+  border: 1.3px solid #222b43;
+  background: #202a3e;
+  color: #7bb8fd;
+}
+body.dark-mode .admin-settings-tab-btn.active,
+body.dark-mode .admin-settings-tab-btn:hover {
+  border: 1.3px solid #3d9df2;
+  background: #1c2a4d;
+  color: #3d9df2;
+}
+body.dark-mode .tab-icon { color: #3d9df2; }
+body.dark-mode .admin-settings-title { color: #e3e9fa; }
+body.dark-mode .admin-settings-desc { color: #95a9c9; }
+body.dark-mode .settings-title { color: #c4d9ff; }
+body.dark-mode .settings-label { color: #99b5ea; }
+body.dark-mode .settings-value { color: #e3e9fa; }
+body.dark-mode .settings-input-group label { color: #aac8fd; }
+
+body.dark-mode .settings-input,
+body.dark-mode .settings-input-group input {
+  background: #19213a;
+  color: #e4eafe;
+  border: 1.4px solid #2a3550;
+}
+
+body.dark-mode .settings-checkbox-label {
+  color: #e4eafe;
+}
+
+body.dark-mode .settings-input:focus {
+  border-color: #3d9df2;
+}
+body.dark-mode .settings-checkbox-desc { color: #728bb4; }
+
+/* === DB MAINTENANCE === */
+body.dark-mode .settings-db-maintenance {
+  border: 1.6px solid #6d6099;
+  background: #231e37;
+}
+body.dark-mode .settings-db-maintenance-title { color: #ffd863; }
+body.dark-mode .settings-db-maintenance-desc { color: #cfc27a; }
+body.dark-mode .settings-db-btn {
+  background: #ffb31b;
+  color: #181824;
+}
+body.dark-mode .settings-db-btn:hover { background: #ffe097; }
+body.dark-mode .settings-refresh-btn {
+  background: #222a3a;
+  color: #76aaff;
+  border: 1.2px solid #273366;
+}
+body.dark-mode .settings-refresh-btn:hover { background: #2a3c60; }
+
+/* === FOOTER === */
+body.dark-mode .admin-footer {
+  background: #20263b;
+  border-top: 1.5px solid #232b42;
+  color: #a7bfe8;
+}
+
+/* === LOGO & FAVICON UPLOAD === */
+body.dark-mode .logo-upload-box,
+body.dark-mode .favicon-upload-box {
+  background: #20263b;
+  border: 1.7px dashed #4163a1;
+  color: #5a82c1;
+}
+
+/* --- Responsive Tweaks --- */
+@media (max-width: 900px) {
+  body.dark-mode .messenger-main {
+    flex-direction: column;
+    height: 86vh;
+  }
+  body.dark-mode .messenger-sidebar {
+    width: 100vw;
+    border-radius: 17px 17px 0 0;
+    border-right: none;
+    border-bottom: 1.2px solid #232326;
+    min-height: 60px;
+  }
+  body.dark-mode .messenger-content {
+    border-radius: 0 0 17px 17px;
+  }
+  body.dark-mode .messenger-messages {
+    padding: 22px 7vw 11px 4vw;
+  }
+  body.dark-mode .messenger-form {
+    padding: 14px 7vw 14px 4vw;
+  }
+  body.dark-mode .messenger-header {
+    padding: 19px 6vw 13px 4vw;
+  }
+  body.dark-mode .account-content {
+    flex-direction: column;
+    gap: 0;
+  }
+  body.dark-mode .account-sidebar {
+    flex-direction: row;
+    width: 100%;
+    border-radius: 16px;
+    margin: 0 0 16px 0;
+    justify-content: space-between;
+    padding: 6px 0;
+  }
+  body.dark-mode .sidebar-item {
+    border-radius: 12px;
+    padding: 9px 9px;
+    border-left: none;
+    border-bottom: 3px solid transparent;
+  }
+  body.dark-mode .sidebar-item.active, 
+  body.dark-mode .sidebar-item:hover {
+    border-left: none;
+    border-bottom: 3px solid #3d9df2;
+  }
+  body.dark-mode .account-main {
+    padding: 18px 4px 16px 4px;
+    border-radius: 14px;
+  }
+}
+@media (max-width: 900px) {
+  body.dark-mode .sidebar {
+    margin-left: 0;
+    margin-top: 18px;
+    max-width: 100%;
+  }
+}
+@media (max-width: 600px) {
+  body.dark-mode .header-search {
+    background: #23252b;
+    color: #ececec;
+  }
+}

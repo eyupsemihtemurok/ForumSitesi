@@ -1,0 +1,696 @@
+body {
+  background: #f4f6fa;
+}
+
+/* Profil Kartı Temel */
+.profile-container {
+  max-width: 1160px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 32px 0 #0002;
+  padding: 32px 30px 28px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+}
+
+.main-content {
+  margin-top: 30px;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+}
+
+.profile-avatar {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  border: 3px solid #1760bf;
+  object-fit: cover;
+  background: #f3f7fa;
+}
+
+.profile-username {
+  font-size: 1.45rem;
+  font-weight: bold;
+  color: #222f47;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile-role {
+  background: #eaf5f9;
+  color: #108b41;
+  font-size: 0.94rem;
+  padding: 2px 12px;
+  border-radius: 9px;
+  margin-left: 10px;
+  font-weight: 500;
+}
+
+.profile-bio {
+  margin-top: 3px;
+  color: #4e5b75;
+  font-size: 1.01rem;
+}
+
+.profile-socials {
+  margin-top: 8px;
+  display: flex;
+  gap: 25px;
+}
+.profile-socials a {
+  color: #5579a7;
+  font-size: 1.27rem;
+  
+}
+.profile-socials a:hover {
+  color: #1760bf;
+}
+
+.profile-stats {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  margin: 26px 0 12px 0;
+  background: #f7f9fb;
+  border-radius: 9px;
+  padding: 14px 0;
+}
+.profile-stats > div {
+  flex: 1;
+  text-align: center;
+  color: #232c3d;
+  font-size: 1.05rem;
+  font-weight: 500;
+  border-right: 1px solid #e8eaf1;
+}
+.profile-stats > div:last-child {
+  border-right: none;
+}
+
+.profile-meta {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  color: #6b7c99;
+  font-size: 1rem;
+  margin-bottom: 18px;
+}
+.profile-online {
+  color: #0ac58e;
+  align-items: center;
+  gap: 4px;
+}
+.profile-online-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: #43d790;
+  border-radius: 50%;
+  margin-right: 3px;
+}
+
+.profile-topics {
+  width: 100%;
+  margin-top: 18px;
+}
+.profile-topics h3 {
+  color: #202b38;
+  font-size: 1.13rem;
+  margin-bottom: 8px;
+}
+.profile-topics ul {
+  color: #5579a7;
+  font-size: 0.98rem;
+}
+.profile-tabs {
+  display: flex;
+  gap: 0;
+  width: 100%;
+  margin-top: 28px;
+  border-bottom: 2.2px solid #eaeef4;
+  background: transparent;
+}
+
+.profile-tabs button {
+  flex: 1;
+  background: none;
+  border: none;
+  outline: none;
+  padding: 13px 0 10px 0;
+  font-size: 1.05rem;
+  color: #4975b2;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.18s, border-bottom 0.2s;
+  border-bottom: 2.5px solid transparent;
+  position: relative;
+  border-radius: 0;
+}
+
+.profile-tabs button.active,
+.profile-tabs button:hover {
+  color: #1760bf;
+  border-bottom: 2.5px solid #1760bf;
+  background: #f3f8ff;
+}
+
+.profile-tab-content {
+  width: 100%;
+  min-height: 110px;
+  padding: 20px 8px 0 0;
+  color: #232c3d;
+  font-size: 1.01rem;
+}
+
+/* --- PROFİL MESAJLARI (profile-messages-tab) --- */
+
+.profile-messages-tab {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.profile-message-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 12px 0 10px 0;
+  border-bottom: 1.5px solid #f1f3f7;
+  margin-bottom: 18px;
+}
+
+.profile-message-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #f3f7fa;
+  object-fit: cover;
+  border: 2.5px solid #1760bf33;
+  box-shadow: 0 2px 8px #0001;
+}
+
+.profile-message-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.profile-message-input {
+  min-height: 38px;
+  max-height: 110px;
+  resize: vertical;
+  border: 1.2px solid #dbe8f9;
+  border-radius: 10px;
+  background: #f7fafc;
+  padding: 10px 14px;
+  font-size: 1.01rem;
+  color: #232c3d;
+  transition: border 0.18s;
+}
+
+.profile-message-input:focus {
+  border-color: #1760bf;
+  outline: none;
+  background: #fff;
+}
+
+.profile-message-input:disabled {
+  background: #f2f3f6;
+  color: #95a1b3;
+  cursor: not-allowed;
+}
+
+.profile-message-toolbar {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.profile-message-send {
+  background: linear-gradient(90deg, #1760bf 70%, #3d9df2 100%);
+  color: #fff;
+  font-weight: 600;
+  padding: 6px 20px;
+  border: none;
+  border-radius: 7px;
+  font-size: 1.01rem;
+  cursor: pointer;
+  box-shadow: 0 2px 10px #1760bf11;
+  transition: background 0.18s, opacity 0.2s;
+}
+
+.profile-message-send:disabled {
+  background: #b1c5df;
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.profile-messages-list {
+  margin-top: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.profile-message-item {
+  background: #f8fafc;
+  border-radius: 10px;
+  padding: 12px 14px 10px 14px;
+  box-shadow: 0 2px 7px #0001;
+  color: #28334a;
+  font-size: 1rem;
+}
+
+.profile-message-item b {
+  color: #1760bf;
+}
+
+.profile-message-error {
+  color: #c63241;
+  background: #fff0f3;
+  border-radius: 6px;
+  padding: 10px;
+  text-align: center;
+}
+
+.profile-message-empty {
+  opacity: 0.7;
+  text-align: center;
+  font-size: 0.99rem;
+  color: #789;
+  padding: 18px 0;
+}
+
+/* Her bir mesaj kutusu */
+.profile-message-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 15px 18px;
+  background: #f8fafd;
+  border-radius: 13px;
+  margin-bottom: 17px;
+  box-shadow: 0 2px 10px #c2dbff18;
+}
+
+/* Avatar */
+.profile-message-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #dde4fc;
+}
+
+/* Mesaj sağ tarafı */
+.profile-message-meta {
+  flex: 1;
+}
+
+/* Üst satır: isim ve tarih */
+.profile-message-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 2px;
+}
+
+/* Yazar ismi */
+.profile-message-author {
+  font-size: 16px;
+  color: #5a7db1;
+  font-weight: bold;
+}
+
+/* Tarih */
+.profile-message-date {
+  color: #8d98b2;
+  font-size: 13px;
+}
+
+/* Mesaj metni */
+.profile-message-text {
+  font-size: 15px;
+  color: #232c3d;
+  margin-top: 4px;
+}
+
+.profile-about-tab {
+  background: transparent;
+  border-radius: 12px;
+  padding: 24px 28px;
+  color: #2a2f4a;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+}
+
+.profile-about-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  border-bottom: 1px solid #dcdfe6;
+  padding-bottom: 12px;
+}
+
+.profile-about-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: #2a2f4a;
+}
+
+.profile-about-col span:first-child {
+  font-weight: 700;
+  font-size: 15px;
+  color: #5a7db1;
+}
+
+.profile-about-col span:last-child {
+  font-weight: 400;
+  font-size: 14px;
+  color: #4a566f;
+}
+
+.profile-about-row:last-child {
+  border: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.about-link {
+  color: #6b8cce;
+  text-decoration: underline;
+  cursor: pointer;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.about-link:hover {
+  color: #4a6aa1;
+}
+
+/* Etkinlikler */
+.activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 18px;
+}
+.activity-card {
+  display: flex;
+  align-items: flex-start;
+  background: #f8fafd;
+  border-radius: 13px;
+  padding: 16px 22px;
+  box-shadow: 0 2px 14px #1760bf12;
+  gap: 14px;
+}
+.activity-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 8px;
+  border: 2px solid #e3e7f5;
+}
+.activity-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.activity-main {
+  font-size: 16px;
+  color: #5a7db1;
+}
+.activity-link {
+  text-decoration: none;
+  color: #5a7db1;
+  font-weight: bold;
+}
+.activity-link:hover {
+  color: #3d9df2;
+}
+.activity-category {
+  color: #1760bf;
+  font-weight: 500;
+}
+.activity-username {
+  color: #2b2e4a;
+  font-weight: 600;
+}
+.activity-excerpt {
+  font-size: 15px;
+  color: #232c3d;
+  margin: 2px 0 3px 0;
+  opacity: 0.9;
+}
+.activity-date {
+  font-size: 13px;
+  color: #7a8599;
+}
+
+/* Mesajlar */
+.profile-messages-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.profile-message-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  background: #f8fafd;
+  border-radius: 18px;
+  padding: 18px 24px;
+  box-shadow: 0 2px 16px #1760bf11;
+  text-decoration: none;
+  color: #232c3d;
+  transition: box-shadow 0.17s, transform 0.13s;
+  cursor: pointer;
+  border: 1.5px solid #e3e7f5;
+}
+
+.profile-message-card:hover {
+  background: #eef5ff;
+  box-shadow: 0 4px 22px #1760bf22, 0 2px 12px #0002;
+  transform: translateY(-2px) scale(1.012);
+}
+
+.profile-message-card-avatar img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2.5px solid #1760bf22;
+  background: #dde9f5;
+}
+
+.profile-message-card-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.profile-message-card-title {
+  font-size: 19px;
+  font-weight: bold;
+  color: #4a6aa1;
+  margin-bottom: 4px;
+  line-height: 1.19;
+}
+
+.profile-message-card-desc {
+  font-size: 16px;
+  color: #232c3d;
+  margin-bottom: 7px;
+}
+
+.profile-message-card-meta {
+  font-size: 13.5px;
+  color: #6a7899;
+  opacity: 0.84;
+  margin-top: 2px;
+}
+
+.profile-message-card-post-title {
+  color: #4a6aa1;
+  font-weight: 500;
+}
+
+.profile-message-card-meta i {
+  color: #4a6aa1;
+}
+
+/* Katagori */
+.profile-category-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8fafd;
+  border-radius: 13px;
+  padding: 18px 24px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 12px #1760bf11;
+}
+
+.profile-category-name {
+  font-weight: 700;
+  font-size: 17px;
+  color: #4a6aa1;
+}
+
+.profile-category-stats {
+  font-size: 15px;
+  color: #3d9df2;
+  display: flex;
+  gap: 18px;
+}
+
+.profile-category-stats b {
+  color: #232c3d;
+  font-weight: bold;
+}
+
+/* Rapor et - Düzenle - Sil */
+.profile-message-actions {
+  display: flex;
+  gap: 18px;
+  margin-top: 8px;
+  margin-bottom: 3px;
+  opacity: 0.68;
+}
+
+.profile-message-actions button,
+.profile-message-actions a {
+  background: none;
+  border: none;
+  color: #2a4a88;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0 4px 0 0;
+  font-family: inherit;
+  font-weight: 500;
+  opacity: 0.9;
+  transition: color 0.18s, opacity 0.18s, text-decoration 0.18s;
+  text-decoration: none;
+  outline: none;
+}
+
+.profile-message-actions button:hover,
+.profile-message-actions a:hover {
+  color: #0742f2;
+  opacity: 1;
+  text-decoration: none;
+}
+
+/* Sil: kırmızı */
+.profile-message-actions .delete {
+  color: #e94a4a;
+}
+.profile-message-actions .delete:hover {
+  color: #d31d1d;
+}
+
+/* Düzenleme kutusu (profil mesajı) */
+.profile-message-editbox {
+  border-radius: 10px;
+  padding: 18px 22px 16px 22px;
+  margin: 4px 0 9px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.profile-edit-input {
+  border: 1.4px solid #c6daf5;
+  border-radius: 7px;
+  padding: 10px 14px;
+  background: #fff;
+  font-size: 1.05rem;
+  color: #232c3d;
+  resize: vertical;
+}
+
+.profile-edit-input:focus {
+  border-color: #1760bf;
+  outline: none;
+}
+
+.profile-edit-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.profile-save-btn {
+  background: linear-gradient(90deg, #1760bf 80%, #3d9df2 100%);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 18px;
+  font-size: 1.01rem;
+  cursor: pointer;
+  transition: background 0.18s, opacity 0.2s;
+  box-shadow: 0 2px 8px #1760bf12;
+}
+.profile-save-btn:disabled {
+  background: #b1c5df;
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.profile-cancel-btn {
+  background: #f5f7fa;
+  color: #789;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 15px;
+  font-size: 1.01rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.17s, color 0.16s;
+}
+.profile-cancel-btn:hover {
+  background: #e7eff7;
+  color: #0742f2;
+}
+
+.blocked-message {
+  margin: 1rem auto;
+  max-width: 600px;
+  padding: 20px 30px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-align: center;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.1);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border: 1.5px solid transparent;
+  color: red;
+}
+
+@media (max-width: 600px) {
+  .profile-message-box {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .profile-message-avatar {
+    align-self: center;
+  }
+  .profile-messages-tab {
+    padding: 0 0 24px 0;
+  }
+}

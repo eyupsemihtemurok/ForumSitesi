@@ -1,0 +1,22 @@
+/* === Genel sayfa açılış animasyonu === */
+.page-fade-in {
+  opacity: 0;
+  transform: translateY(33px);
+  animation: fadeInUp 0.6s ease forwards;
+}
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === Buton hover animasyonu === */
+.btn-hover-scale {
+  transition: transform 0.25s ease;
+}
+.btn-hover-scale:hover,
+.btn-hover-scale:focus {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}

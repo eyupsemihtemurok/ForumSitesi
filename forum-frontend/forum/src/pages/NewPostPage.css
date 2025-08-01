@@ -1,0 +1,205 @@
+.new-post-page {
+  max-width: 690px;
+  margin: 40px auto 0 auto;
+  background: #fff;
+  border-radius: 13px;
+  box-shadow: 0 8px 32px #1e365620;
+  padding: 32px 28px 30px 28px;
+}
+.new-post-title {
+  font-size: 1.33rem;
+  font-weight: 700;
+  margin-bottom: 26px;
+  color: #1760bf;
+  letter-spacing: 0.5px;
+  text-align: left;
+}
+.new-post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.new-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.new-form-group label {
+  color: #4572ae;
+  font-size: 1.02rem;
+  font-weight: 500;
+  margin-bottom: 1px;
+}
+.req {
+  color: #ef4146;
+  font-weight: 700;
+  margin-left: 3px;
+  font-size: 1.04em;
+}
+.new-form-group input[type="text"],
+.new-form-group select {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1.3px solid #3d9df2;
+  background: #fff;
+  color: #232c3d;
+  font-size: 1.06rem;
+  transition: border 0.15s;
+}
+.new-form-group input[type="text"]:focus,
+.new-form-group select:focus {
+  border-color: #1760bf;
+  outline: none;
+}
+.new-form-group select {
+  font-size: 1.04rem;
+  font-weight: 500;
+}
+
+.tag-input-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  background: #f7faff;
+  border-radius: 8px;
+  padding: 6px 7px;
+  min-height: 39px;
+}
+.tag {
+  background: #1760bf18;
+  color: #1760bf;
+  border-radius: 6px;
+  padding: 4px 10px 4px 9px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  margin-right: 2px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.tag button {
+  background: none;
+  border: none;
+  color: #af153c;
+  font-size: 1.1em;
+  cursor: pointer;
+  margin-left: 2px;
+}
+.tag-input {
+  border: none;
+  background: transparent;
+  font-size: 1rem;
+  color: #222b3a;
+  min-width: 70px;
+  outline: none;
+  margin-left: 2px;
+}
+.file-drop-area {
+  border-radius: 8px;
+  background: #f7faff;
+  border: 1.3px dashed #b4caf2;
+  padding: 14px 4px 11px 14px;
+}
+.file-btn {
+  background: #1760bf;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 15px;
+  font-size: 1.01rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-right: 9px;
+  margin-bottom: 8px;
+  transition: 0.13s;
+}
+.file-btn:hover {
+  background: linear-gradient(90deg, #348ffc 0%, #1753bc 100%);
+  box-shadow: 0 6px 32px #1753bc33, 0 1.5px 6px #1453a325;
+  transform: translateY(-2px) scale(1.025);
+}
+.file-list {
+  margin-top: 3px;
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.file-chip {
+  background: #e8eefc;
+  color: #29458a;
+  border-radius: 5px;
+  padding: 4px 9px;
+  font-size: 0.97rem;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.file-chip button {
+  background: none;
+  border: none;
+  color: #ce3444;
+  font-size: 1.09em;
+  margin-left: 2px;
+  cursor: pointer;
+}
+.new-form-group input[type="checkbox"] {
+  accent-color: #1760bf;
+}
+
+.new-post-btn {
+  margin-top: 13px;
+  background: linear-gradient(90deg, #1760bf 80%, #3d9df2 100%);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.09rem;
+  padding: 13px 0;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 2px 14px #1760bf24;
+  transition: 0.13s;
+}
+.new-post-btn:hover {
+  background: linear-gradient(90deg, #348ffc 0%, #1753bc 100%);
+  box-shadow: 0 6px 32px #1753bc33, 0 1.5px 6px #1453a325;
+  transform: translateY(-2px) scale(1.045);
+}
+
+/* Animasyon */
+@keyframes fadeInScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Quill editör düzeltmesi */
+.ql-container {
+  background: #f6f8fc;
+  border: 1.5px solid #c7d8f5;
+  color: #1a2232;
+  min-height: 140px;
+  border-radius: 0 0 9px 9px;
+}
+.ql-toolbar {
+  background: #e3ecfb;
+  border-radius: 9px 9px 0 0;
+  border: 1.5px solid #c7d8f5;
+  border-bottom: none;
+}
+.ql-editor {
+  background: transparent;
+  color: #1a2232;
+  min-height: 110px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 1.06rem;
+}
+.ql-editor::before {
+  color: #6a86b6;
+  opacity: 0.6;
+}

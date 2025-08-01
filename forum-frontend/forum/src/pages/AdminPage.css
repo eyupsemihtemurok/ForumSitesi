@@ -1,0 +1,2085 @@
+/* === Ana Wrapper === */
+
+.admin-root {
+  display: flex;
+  max-width: 1500px;
+  margin: 32px auto 0;
+  width: 100%;
+  color: #232c3d;
+  border-radius: 0 0 8px 8px;
+  border-top: 1.5px solid #19213a;
+  font-size: 15px;
+  box-shadow: 0 4px 18px #23252b18;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+/* === Sarmalayıcı (sidebar + içerik+footer) === */
+.admin-page-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* === Sidebar === */
+.admin-sidebar {
+  width: 210px;
+  background: #19213a;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 30px 0;
+  min-height: 80vh;
+}
+.admin-logo {
+  font-weight: 700;
+  font-size: 22px;
+  margin-bottom: 38px;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+.admin-logo-mini {
+  font-size: 12px;
+  font-weight: 400;
+  color: #b2bddf;
+  margin-top: 3px;
+}
+.admin-sidebar-item {
+  display: flex;
+  align-items: center;
+  padding: 15px 28px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 16px;
+  transition: background 0.16s, border-left 0.16s;
+  border-left: 4px solid transparent;
+}
+.admin-sidebar-item.active {
+  background: #273366;
+  border-left: 4px solid #2c81ff;
+}
+.admin-sidebar-icon {
+  font-size: 20px;
+  margin-right: 14px;
+}
+
+/* === Ana İçerik === */
+.admin-main {
+  flex: 1;
+  padding: 35px 55px 40px 55px;
+  display: flex;
+  flex-direction: column;
+  background: #ffffffb0;
+}
+
+/* === Dashboard Title & Subtitle === */
+.admin-title {
+  font-weight: 700;
+  font-size: 2rem;
+  margin-top: 27px;
+  margin-bottom: 8px;
+}
+.admin-subtitle {
+  color: #68749d;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+/* === Stat Cards Row === */
+.admin-stats-row {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 36px;
+}
+
+/* === Stat Card === */
+.admin-statcard {
+  background: #fff;
+  flex: 1;
+  border-radius: 13px;
+  padding: 28px 27px;
+  box-shadow: 0 2px 14px #dbe3ef22;
+  display: flex;
+  flex-direction: column;
+  min-width: 180px;
+}
+.admin-statcard-value {
+  font-size: 29px;
+  font-weight: 700;
+}
+.admin-statcard-label {
+  color: #2a3353;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 4px;
+  margin-bottom: 8px;
+}
+.admin-statcard-rate {
+  color: #16b885;
+  font-size: 14px;
+  font-weight: 600;
+}
+.admin-statcard-rate.negative {
+  color: #ea3d47;
+}
+
+/* === Bottom part: Activities & Side boxes === */
+.admin-bottom-row {
+  display: flex;
+  gap: 28px;
+}
+.admin-activities {
+  background: #fff;
+  flex: 1;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px #dbe3ef44;
+  padding: 26px 30px;
+  min-height: 350px;
+}
+.admin-activities-title {
+  font-weight: 600;
+  font-size: 19px;
+  margin-bottom: 18px;
+}
+.admin-activity-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 19px;
+}
+.admin-activity-avatar {
+  background: #f2f6fd;
+  color: #3256c1;
+  border-radius: 100%;
+  width: 38px;
+  height: 38px;
+  font-size: 15px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+}
+.admin-activity-user {
+  font-weight: 600;
+}
+.admin-activity-topic {
+  color: #286bff;
+}
+.admin-activity-time {
+  color: #b1b8c8;
+  font-size: 13px;
+}
+
+/* === Sağdaki kutular === */
+.admin-sideboxes {
+  width: 290px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.admin-sidebox {
+  background: #fff;
+  border-radius: 13px;
+  box-shadow: 0 2px 10px #dbe3ef33;
+  padding: 21px 23px;
+}
+.admin-sidebox-title {
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+.admin-sidebox-row {
+  font-size: 15px;
+  color: #2d3d5b;
+  margin-bottom: 3px;
+}
+.admin-category-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+  font-size: 15px;
+}
+.admin-category-count {
+  color: #2979ff;
+  font-weight: 600;
+  background: #f1f5fe;
+  padding: 2px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  min-width: 28px;
+  text-align: center;
+}
+
+/* === Footer === */
+.admin-footer {
+  background: #fff;
+  border-top: 1.5px solid #ececec;
+  padding: 18px 35px;
+  color: #444e5e;
+  font-size: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 54px;
+  margin-top: auto; /* Ekranın en altına ittirir */
+  box-sizing: border-box;
+  z-index: 20;
+}
+
+/* === KULLANICILAR PANELİ STİLLERİ === */
+.admin-header-row {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+.admin-page-title { 
+  font-size: 2rem; 
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+.admin-page-desc { 
+  font-size: 1.1rem; 
+  color: #68749d; 
+  margin-bottom: 12px; 
+}
+.admin-users-actions { 
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.admin-btn { 
+  padding: 7px 18px; 
+  border-radius: 8px; 
+  border: none; 
+  cursor: pointer; 
+  font-size: 15px; 
+  font-weight: 500; 
+  display: flex; 
+  align-items: center; 
+  gap: 6px;
+}
+.admin-btn-main { 
+  background: #1760bf; 
+  color: #fff;
+}
+.admin-users-searchbar { 
+  margin-bottom: 18px; 
+}
+.admin-users-searchbar input {
+  width: 100%;
+  max-width: 340px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1.2px solid #e5e8f1;
+  font-size: 1.07rem;
+  background: #fff;
+  transition: border .2s;
+}
+.admin-search {
+  width: 300px; 
+  padding: 11px 17px; 
+  border-radius: 9px; 
+  border: 1.5px solid #e6eaf2; 
+  font-size: 15px;
+}
+.admin-users-table-wrap {
+  background: #fff; 
+  border-radius: 13px; 
+  box-shadow: 0 2px 10px #dbe3ef2d; 
+  padding: 0 0 10px 0;
+  overflow-x: auto;
+}
+.admin-users-table {
+  width: 100%; 
+  border-collapse: separate; 
+  border-spacing: 0; 
+  font-size: 15px;
+  min-width: 800px;
+}
+.admin-users-table th, .admin-users-table td { 
+  padding: 13px 10px; 
+  text-align: left; 
+}
+.admin-users-table th { 
+  color: #888eb3; 
+  background: #f7f9fc; 
+  font-weight: 600; 
+}
+.admin-users-table tr:not(:last-child) { 
+  border-bottom: 1.5px solid #ececf0; 
+}
+.admin-users-table td { 
+  vertical-align: middle; 
+}
+.admin-usercell { 
+  display: flex; 
+  align-items: center; 
+  gap: 11px; 
+}
+.admin-user-avatar {
+  background: #7657e7; 
+  color: #fff; 
+  font-weight: 700; 
+  border-radius: 50%; 
+  width: 38px; 
+  height: 38px;
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  font-size: 17px;
+}
+.admin-user-name { 
+  font-weight: 600; 
+}
+.admin-user-mail { 
+  color: #8e93ac; 
+  font-size: 14px; 
+}
+
+.admin-role-label { 
+  padding: 2.5px 14px; 
+  border-radius: 13px; 
+  font-size: 13px; 
+  font-weight: 500;
+}
+.role-admin { 
+  background: #f3e8ff; 
+  color: #a56cf7;
+}
+.role-user { 
+  background: #f5f7fa; 
+  color: #60708a;
+}
+
+.admin-status-active {
+  background: #e5fbee; 
+  color: #3cc68a; 
+  padding: 2.5px 13px; 
+  border-radius: 13px; 
+  font-size: 13px; 
+  font-weight: 500; 
+}
+.admin-status-banned { 
+  background: #fde8ea; 
+  color: #e55774; 
+  padding: 2.5px 13px; 
+  border-radius: 13px; 
+  font-size: 13px; 
+  font-weight: 500; 
+}
+
+.admin-table-btn { 
+  background: none; 
+  border: none; 
+  cursor: pointer;
+  margin-right: 4px; 
+  font-size: 18px; 
+  color: #7377ad; 
+  transition: color .18s;
+}
+.admin-table-btn:hover { 
+  color: #0742f2; 
+}
+
+.admin-users-table input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  accent-color: #2979ff;
+}
+
+/* === MODAL: Filtre ve Yeni Kullanıcı === */
+.admin-filter-modal,
+.admin-newuser-modal,
+.admin-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 5000;
+  background: rgba(33, 38, 55, 0.18);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.admin-newuser-modal-content {
+  position: relative;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 8px 32px rgba(35, 64, 167, 0.2);
+  padding: 32px 40px;
+  max-width: 480px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  box-sizing: border-box;
+  animation: adminModalPop 0.25s cubic-bezier(0.4, 1.7, 0.6, 1) both;
+}
+
+/* Modal İçeriği */
+.admin-newuser-form {
+  border-radius: 20px;
+  max-width: 480px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+/* Modal Başlık ve Kapat Butonu */
+.admin-filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  font-size: 18px;
+  color: #29324d;
+}
+
+.admin-filter-close {
+  background: none;
+  border: none;
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: 28px;
+  color: #a2a9be;
+  cursor: pointer;
+  transition: color 0.14s;
+  padding: 4px 8px;
+  line-height: 1;
+}
+
+.admin-filter-close:hover {
+  color: #d0203d;
+}
+
+/* Input & Select Alanları */
+.admin-newuser-form input,
+.admin-newuser-form select {
+  padding: 12px 16px;
+  font-size: 16px;
+  border: 1.5px solid #d2d9e6;
+  border-radius: 10px;
+  background: #fefefe;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  outline-offset: 2px;
+}
+
+.admin-newuser-form input:focus,
+.admin-newuser-form select:focus {
+  border-color: #1760bf;
+  box-shadow: 0 0 8px rgba(23, 96, 191, 0.4);
+  outline: none;
+}
+
+/* Hata Mesajı */
+.admin-form-error {
+  color: #e33b3b;
+  font-size: 14px;
+  margin-top: -10px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+/* Ekle Butonu */
+.admin-newuser-form button[type="submit"] {
+  padding: 14px;
+  font-size: 16px;
+  background-color: #2979ff;
+  color: white;
+  font-weight: 700;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.admin-newuser-form button[type="submit"]:hover {
+  background-color: #0742f2;
+}
+
+.admin-modal-content,
+.admin-filter-modal-content {
+  background: #fff;
+  border-radius: 28px;
+  box-shadow: 0 12px 40px rgba(35, 64, 167, 0.25), 0 3px 10px rgba(35, 64, 167, 0.1);
+  min-width: 320px;
+  max-width: 90vw;
+  padding: 28px 36px;
+  display: flex;
+  flex-direction: row;
+  position: relative;
+  gap: 18px;
+  animation: adminModalPop 0.25s cubic-bezier(0.4, 1.7, 0.6, 1) both;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2c3358;
+}
+
+.admin-filter-card {
+  flex: 1;
+  border-radius: 18px;
+  padding: 26px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 220px;
+  max-width: 280px;
+  background: #f9fbff;
+  box-shadow: 0 6px 24px rgba(35, 64, 167, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+.admin-filter-card:hover {
+  box-shadow: 0 10px 30px rgba(35, 64, 167, 0.2);
+}
+
+.admin-filter-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  color: #1a204b;
+  letter-spacing: 0.02em;
+}
+
+.admin-filter-label {
+  font-size: 1.1rem;
+  color: #5a607d;
+  margin-bottom: 8px;
+  font-weight: 700;
+  user-select: none;
+}
+
+.admin-filter-select {
+  font-size: 1.05rem;
+  padding: 12px 16px;
+  border-radius: 14px;
+  border: 1.8px solid #cbd3e2;
+  background: #fefefe;
+  width: 100%;
+  box-sizing: border-box;
+  cursor: pointer;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  color: #2c3358;
+  appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg fill='%2367677f' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 18px 18px;
+}
+
+.admin-filter-select:hover,
+.admin-filter-select:focus {
+  border-color: #1760bf;
+  box-shadow: 0 0 10px rgba(23, 96, 191, 0.5);
+  outline: none;
+  background-color: #f0f5ff;
+}
+
+/* Modal kapama butonu */
+.admin-filter-close {
+  background: none;
+  border: none;
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  font-size: 28px;
+  color: #a2a9be;
+  cursor: pointer;
+  z-index: 100;
+  transition: color .14s;
+}
+.admin-filter-close:hover {
+  color: #d0203d;
+}
+
+/* Filtreyi Uygula butonu en sağa sabit */
+.admin-modal-actions {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  position: static;
+  margin-top: 20px;
+  padding-right: 0;
+}
+
+.admin-modal-btn {
+  background: #1760bf;
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  border-radius: 14px;
+  padding: 12px 28px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 16px rgba(23, 96, 191, 0.4);
+}
+.admin-modal-btn:hover {
+  background: #0f3d8b;
+  box-shadow: 0 6px 22px rgba(15, 61, 139, 0.7);
+}
+
+/* Kategori */
+.admin-category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 32px 28px;
+  margin-top: 30px;
+}
+
+.admin-category-card {
+  position: relative;
+  padding: 24px 24px 18px 24px;
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 4px 24px 0 #0001;
+  border-top: 4px solid #2979ff;
+  margin-bottom: 24px;
+  min-width: 350px;
+  min-height: 160px;
+  display: flex;
+  flex-direction: column;
+}
+.admin-category-eye-btn {
+  background: "none";
+  border: "none";
+  cursor: "pointer"; 
+  margin-left: "auto"; 
+  font-size: 22;
+}
+.cat-visible, .cat-hidden {
+  bottom: 0;
+  position: absolute;
+  left: 0;
+  font-size: 13px;
+  box-shadow: 0 0 0 1px #d4ffdb;
+  z-index: 2;
+  margin-left: 24px;
+  margin-bottom: 24px;
+}
+.cat-hidden {
+  background: #ffe6e6;
+  color: #e43a3a;
+  box-shadow: 0 0 0 1px #ffe6e6;
+}
+.admin-category-card:hover {
+  box-shadow: 0 12px 32px #2340a74c;
+}
+.admin-category-card-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  position: relative;
+}
+.admin-category-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  font-size: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: #fff;
+  background: #2979ff;
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+.admin-category-title {
+  font-weight: 700;
+  font-size: 18px;
+  color: #232c3d;
+}
+.admin-category-desc {
+  font-size: 14px;
+  color: #7c8495;
+  margin-top: 2px;
+}
+.admin-category-visibility {
+  margin-left: auto; 
+  font-size: .98rem; 
+  display: flex; 
+  align-items: center; 
+  gap: 2px;
+}
+.cat-visible { 
+  color: #28b24a; 
+  background: #e9fbe6; 
+  padding: 2px 10px; 
+  border-radius: 12px; 
+  font-weight: 500; 
+}
+.cat-hidden  { 
+  color: #c44; 
+  background: #fde9e6; 
+  padding: 2px 10px; 
+  border-radius: 12px; 
+  font-weight: 500; 
+}
+
+.admin-category-stats {
+  display: flex;
+  gap: 14px;
+  margin: 12px auto;
+}
+.admin-category-blocks {
+  background: #efefef66;
+  padding: 10px 110px;
+  border-radius: 7px;
+}
+.cat-stat-number {
+  font-size: 30px;
+  font-weight: 700;
+  color: #222;
+  text-align: center;
+}
+.cat-stat-label {
+  font-size: 14px;
+  color: #757575;
+  text-align: center;
+}
+
+.admin-category-actions {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 6px;
+  justify-content: right;
+}
+.admin-category-actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #9299ad;
+  font-size: 18px;
+  transition: color 0.2s;
+}
+.admin-category-actions button:hover {
+  color: #2979ff;
+}
+.admin-categories-header-row {
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between;
+}
+
+.admin-modal-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 5000;
+  background: rgba(33, 38, 55, 0.18);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.admin-modal {
+  background: #fff; border-radius: 16px; padding: 28px 32px 18px 32px;
+  box-shadow: 0 8px 40px #0002;
+  min-width: 320px;
+  max-width: 95vw;
+}
+.admin-modal.edit-category-modal {
+  min-width: 340px;
+  max-width: 420px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 36px 0 #2460e014;
+  padding: 26px 28px 22px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  animation: popup-fadein 0.22s;
+}
+@keyframes popup-fadein {
+  from { transform: scale(0.96) translateY(40px); opacity: 0; }
+  to   { transform: scale(1) translateY(0); opacity: 1; }
+}
+.edit-modal-close:hover { color: #f23e3e; }
+
+.edit-modal-header {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1.2px solid #e3ebf4;
+  padding-bottom: 10px;
+}
+
+.edit-modal-close {
+  background: none;
+  border: none;
+  font-size: 1.45rem;
+  color: #888;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: color 0.17s;
+}
+.edit-modal-close:hover { color: #f23e3e; }
+
+.edit-modal-form label {
+  font-size: 0.98rem;
+  font-weight: 500;
+  margin-bottom: 2px;
+  margin-top: 9px;
+  display: block;
+}
+.edit-input, .edit-textarea {
+  width: 92%;
+  padding: 11px 12px;
+  border: 1.3px solid #d2e5fa;
+  border-radius: 8px;
+  font-size: 1.07rem;
+  background: #f9fbfc;
+  color: #232c3d;
+  margin-bottom: 7px;
+  margin-top: 3px;
+  transition: border 0.2s;
+}
+.edit-input:focus, .edit-textarea:focus {
+  border-color: #2979ff;
+  outline: none;
+}
+.edit-textarea {
+  min-height: 45px;
+  resize: vertical;
+}
+
+.edit-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 14px;
+}
+.edit-btn.edit-cancel {
+  background: #fff;
+  color: #2979ff;
+  border: 1.2px solid #d7e3fa;
+  border-radius: 7px;
+  font-weight: 500;
+  padding: 8px 16px;
+  font-size: 1rem;
+  transition: background 0.18s;
+}
+.edit-btn.edit-cancel:hover { background: #f4f7fa; }
+.edit-btn.edit-save {
+  background: #2979ff;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 7px;
+  padding: 8px 20px;
+  font-size: 1rem;
+  box-shadow: 0 2px 7px 0 #2979ff19;
+  transition: background 0.16s;
+}
+.edit-btn.edit-save:hover { background: #1760bf; }
+
+.admin-modal-header {
+  font-size: 1.2rem; font-weight: 600;
+  margin-bottom: 14px;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.admin-modal-close {
+  border: none; background: none; font-size: 1.6rem; color: #888;
+  cursor: pointer;
+}
+.admin-modal-form label {
+  margin: 6px 0 3px 0; font-size: 0.98rem;
+  color: #293042;
+  font-weight: 500;
+  display: block;
+}
+.admin-modal-form input,
+.admin-modal-form textarea {
+  width: 93%;
+  border: 1.5px solid #dde3f0;
+  border-radius: 7px;
+  padding: 10px 13px;
+  font-size: 1.06rem;
+  margin-bottom: 13px;
+  background: #f8fafc;
+  color: #2d3247;
+  transition: border-color 0.2s;
+}
+
+
+.admin-modal-form input:focus,
+.admin-modal-form textarea:focus {
+  border-color: #2979ff;
+  outline: none;
+}
+
+.admin-category-eye-btn {
+  position: absolute;
+  border: none;
+  background: none;
+  right: 0;
+  top: 2px;
+}
+
+.admin-modal.delete-category-modal {
+  min-width: 330px;
+  max-width: 400px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 8px 36px 0 #2460e014;
+  padding: 32px 30px 26px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  animation: popup-fadein 0.22s;
+}
+
+.delete-modal-title {
+  font-size: 1.18rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.delete-modal-message {
+  color: #283249;
+  margin-bottom: 18px;
+  font-size: 1.04rem;
+}
+
+.delete-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.delete-btn {
+  background: #fff;
+  color: #f23e3e;
+  border: 1.3px solid #f6d4db;
+  border-radius: 7px;
+  font-weight: 500;
+  padding: 8px 15px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.18s, color 0.15s;
+}
+
+.delete-btn:hover {
+  background: #f8e3e8;
+  color: #b30026;
+}
+
+.cancel-btn {
+  background: #fff;
+  color: #2979ff;
+  border: 1.2px solid #d7e3fa;
+  border-radius: 7px;
+  font-weight: 500;
+  padding: 8px 15px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.18s, color 0.15s;
+}
+
+.cancel-btn:hover {
+  background: #f3f8fe;
+  color: #174ca7;
+}
+
+.admin-modal.settings-category-modal {
+  min-width: 330px;
+  max-width: 420px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 8px 36px 0 #2460e014;
+  padding: 32px 32px 24px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  animation: popup-fadein 0.22s;
+}
+
+.settings-modal-title {
+  font-size: 1.18rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.settings-modal-row {
+  display: flex;
+  gap: 8px;
+  font-size: 1.07rem;
+  margin-bottom: 7px;
+}
+
+.settings-label {
+  min-width: 84px;
+  color: #68708d;
+  font-weight: 500;
+}
+
+.settings-value {
+  color: #232c3d;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.settings-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.settings-close-btn {
+  background: #fff;
+  color: #2979ff;
+  border: 1.2px solid #d7e3fa;
+  border-radius: 7px;
+  font-weight: 500;
+  padding: 8px 15px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.18s, color 0.15s;
+}
+.settings-close-btn:hover {
+  background: #f3f8fe;
+  color: #174ca7;
+}
+
+/* Gönderiler */
+.admin-table-wrapper {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px #0001;
+  margin-top: 30px;
+  padding: 0;
+  border: 1px solid #f0f0f4;
+}
+
+.admin-posts-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 1.06rem;
+  background: transparent;
+}
+
+.admin-posts-table th,
+.admin-posts-table td {
+  padding: 15px 13px;
+  background: none;
+  border: none;
+}
+
+.admin-posts-table th {
+  color: #252f43;
+  font-weight: 700;
+  font-size: 1.08em;
+  background: #f7f9fb;
+  border-bottom: 2px solid #f1f2f6;
+  letter-spacing: .01em;
+}
+
+.admin-posts-table td {
+  color: #29344b;
+  font-weight: 500;
+  border-bottom: 1px solid #f2f2fa;
+  vertical-align: middle;
+  font-size: 1em;
+}
+
+.admin-posts-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Hover efekti */
+.admin-posts-table tr:hover td {
+  background: #f5f9fe;
+  box-shadow: 0 3px 14px #002e550a;
+}
+
+/* Başlık */
+.admin-post-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.admin-post-title {
+  font-weight: 600;
+  color: #1e2e4a;
+  font-size: 1.03em;
+}
+.pin-icon, .flag-icon {
+  font-size: 1em;
+  margin-left: 2px;
+  color: #2979ff;
+}
+.flag-icon { color: #e05151; }
+
+.admin-post-author {
+  color: #8590af;
+  font-size: 0.98em;
+  margin-top: 2px;
+}
+
+/* Badge'ler */
+.category-badge {
+  display: inline-block;
+  padding: 4px 13px;
+  border-radius: 9px;
+  background: #eaf1fd;
+  color: #2979ff;
+  font-weight: 600;
+  font-size: .97em;
+  margin-top: 2px;
+}
+.status-badge {
+  border-radius: 8px;
+  padding: 3px 12px;
+  font-size: .98em;
+  font-weight: 500;
+  display: inline-block;
+  margin-top: 1px;
+}
+.status-live { background: #eafaea; color: #22a466; }
+.status-draft { background: #f6f6fa; color: #757c91; }
+.status-waiting { background: #fffbe8; color: #ebc600; }
+
+/* İstatistikler */
+.admin-post-comments,
+.admin-post-views {
+  margin-right: 15px;
+  color: #727ca7;
+  font-size: .98em;
+}
+.admin-post-comments svg,
+.admin-post-views svg {
+  margin-right: 2px;
+  vertical-align: -2px;
+}
+.admin-post-comments:last-child,
+.admin-post-views:last-child {
+  margin-right: 0;
+}
+
+.admin-post-date {
+  color: #8b92a7;
+  font-size: .97em;
+}
+
+/* İşlemler */
+.admin-table-btn {
+  background: none;
+  border: none;
+  color: #69749c;
+  font-size: 1.19em;
+  margin: 0 3px;
+  padding: 6px 7px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background 0.14s, color 0.14s;
+  outline: none;
+}
+.admin-table-btn:hover {
+  background: #ecf2fa;
+  color: #0742f2;
+}
+
+/* Pagination */
+.admin-pagination {
+  display: flex;
+  justify-content: flex-end;
+  gap: 14px;
+  padding: 16px 10px 12px 10px;
+}
+.admin-pagination button {
+  background: #fff;
+  color: #0742f2;
+  border: 1.2px solid #dde3f5;
+  border-radius: 7px;
+  padding: 6px 16px;
+  font-weight: 500;
+  transition: background 0.12s;
+  cursor: pointer;
+}
+.admin-pagination button:disabled {
+  background: #f6f8fc;
+  color: #a1accb;
+}
+.admin-pagination span {
+  background: #0742f2;
+  color: #fff;
+  border-radius: 6px;
+  font-weight: 600;
+  padding: 6px 14px;
+  margin: 0 3px;
+}
+
+/* Search ve filter bar */
+.admin-posts-header-row {
+  display: flex;
+  margin-bottom: 9px;
+  flex-direction: column;
+}
+
+.admin-posts-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.admin-search {
+  border: 1.5px solid #c6daf5;
+  border-radius: 8px;
+  padding: 7px 15px;
+  font-size: 1em;
+  background: #fafdff;
+  transition: border-color 0.17s;
+}
+.admin-search:focus { border-color: #2979ff; }
+.admin-filter-select {
+  border: 1.5px solid #e2eafc;
+  border-radius: 8px;
+  padding: 7px 13px;
+  background: #fafdff;
+  font-size: 1em;
+}
+
+.admin-btn-light {
+  background: #f6f8fc;
+  color: #0742f2;
+  border: 1.3px solid #dde3f5;
+  border-radius: 7px;
+  padding: 8px 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .12s;
+}
+.admin-btn-light:hover {
+  background: #eaf1fd;
+}
+.admin-author-avatar {
+  color: #a2b6da;
+  font-size: 1.25em;
+  vertical-align: middle;
+  margin-right: 7px;
+}
+.admin-author-name {
+  color: #46576d;
+  font-weight: 500;
+}
+
+.admin-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end; /* gerekirse center/başka deneyebilirsin */
+  gap: 30px;
+}
+
+.admin-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+/* ========= Settings ========= */
+/* === Genel ===*/
+.admin-settings-container {
+  max-width: 1100px;
+  background: none;
+  min-height: 600px;
+}
+
+.admin-settings-content {
+  display: flex;
+  gap: 24px;
+}
+
+.admin-settings-sidebar {
+  width: 195px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-right: 20px;
+}
+
+.admin-settings-tab-btn {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font-size: 1.08rem;
+  padding: 15px 17px;
+  border-radius: 10px;
+  border: 1.3px solid #e5e9f5;
+  background: #f7faff;
+  margin-bottom: 8px;
+  font-weight: 500;
+  transition: border 0.16s, background 0.18s;
+}
+
+.admin-settings-tab-btn.active,
+.admin-settings-tab-btn:hover {
+  border: 1.3px solid #1760bf;
+  background: #e8f1ff;
+  color: #0742f2;
+}
+
+.tab-icon {
+  font-size: 1.45rem;
+  display: inline-flex;
+  align-items: center;
+}
+
+.admin-settings-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px #06102b13;
+  padding: 36px 40px 26px 40px;
+  margin-bottom: 34px;
+  min-width: 860px;
+  min-height: 488px;
+}
+
+.settings-section + .settings-section {
+  margin-top: 34px;
+}
+
+.admin-settings-header {
+  margin-bottom: 16px;
+}
+
+.admin-settings-title {
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: #232c3d;
+}
+
+.admin-settings-desc {
+  font-size: 1.13rem;
+  color: #6c7a95;
+  margin-bottom: 12px;
+  margin-top: 5px;
+}
+
+.settings-row2 {
+  display: flex;
+  gap: 28px;
+  margin-bottom: 20px;
+}
+
+.settings-checkbox-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.settings-checkbox-col {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.settings-title {
+  font-weight: 700;
+  font-size: 1.16rem;
+  margin-bottom: 14px;
+  color: #212b36;
+}
+
+.settings-row {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+.settings-input-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.settings-input {
+  border: 1.5px solid #e5e8ef;
+  border-radius: 9px;
+  padding: 10px 14px;
+  font-size: 1.04rem;
+  background: #f8f9fb;
+  width: 100%;
+  transition: border .18s;
+  margin-top: 4px;
+  box-sizing: border-box;
+}
+
+.settings-input:focus {
+  border-color: #1760bf;
+  outline: none;
+}
+
+.settings-input-group label {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #1a2332;
+  margin-bottom: 2px;
+}
+
+.settings-checkbox-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 10px;
+}
+
+.settings-checkbox-row label {
+  display: flex;
+  align-items: center;
+  font-size: 1.05rem;
+  cursor: pointer;
+  gap: 9px;
+  font-weight: 500;
+}
+
+.settings-checkbox-row input[type="checkbox"] {
+  accent-color: #0742f2;
+  width: 20px;
+  height: 20px;
+  margin-left: 12px; /* Checkbox sağda olacaksa */
+}
+
+.settings-checkbox-desc {
+  color: #6e7a90;
+  margin-left: 7px;
+  font-weight: 400;
+  font-size: 0.97rem;
+}
+
+.settings-footer {
+  margin-top: 24px;
+  text-align: right;
+}
+
+.settings-save-btn {
+  background: linear-gradient(90deg, #1760bf 75%, #3d9df2 100%);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 9px;
+  padding: 11px 24px;
+  font-size: 1.1rem;
+  box-shadow: 0 2px 8px #0a258422;
+  cursor: pointer;
+  transition: background .18s;
+}
+
+.settings-save-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.settings-checkbox-list.vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.settings-checkbox-block {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.settings-checkbox-block input[type="checkbox"] {
+  accent-color: #0742f2;
+  width: 21px;
+  height: 21px;
+  margin-top: 2px;
+}
+
+.settings-checkbox-label {
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: #232c3d;
+  display: block;
+}
+
+.settings-checkbox-desc {
+  display: block;
+  font-size: 1rem;
+  color: #5c6b85;
+  font-weight: 400;
+  margin-top: 1px;
+  margin-left: 0;
+}
+
+/* === Güvenlik === */
+.security-settings-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px #06102b13;
+  padding: 36px 40px 30px 40px;
+  min-width: 780px;
+  max-width: 900px;
+  margin: 0 auto 34px auto;
+}
+
+.security-section-title {
+  font-weight: 700;
+  font-size: 1.16rem;
+  color: #212b36;
+  margin-bottom: 14px;
+}
+
+.security-row {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.security-setting-label {
+  font-weight: 600;
+  color: #2b3553;
+  margin-bottom: 4px;
+  font-size: 1.07rem;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.security-setting-desc {
+  color: #7889aa;
+  font-size: 0.98rem;
+  margin-left: 2px;
+}
+
+.security-checkbox-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  gap: 10px;
+}
+
+.security-checkbox-row label {
+  font-size: 1.04rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+}
+
+.security-checkbox-row input[type="checkbox"] {
+  accent-color: #0742f2;
+  width: 20px;
+  height: 20px;
+  margin-left: 10px; /* checkbox sağda */
+}
+
+.security-input-row {
+  margin: 20px 0 10px 0;
+}
+
+.security-input-row label {
+  font-weight: 500;
+  font-size: 1.05rem;
+  margin-bottom: 7px;
+  display: block;
+}
+
+.security-input-row input[type="text"], 
+.security-input-row input[type="number"] {
+  border: 1.2px solid #e5e8ef;
+  border-radius: 8px;
+  padding: 10px 13px;
+  background: #f8f9fb;
+  font-size: 1.02rem;
+  width: 320px;
+  transition: border .22s;
+}
+
+.security-input-row input:focus {
+  border-color: #1760bf;
+  outline: none;
+}
+
+.security-save-btn {
+  background: linear-gradient(90deg, #1760bf 80%, #3d9df2 100%);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 9px;
+  padding: 11px 24px;
+  font-size: 1.08rem;
+  margin-top: 20px;
+  float: right;
+  box-shadow: 0 2px 8px #0a258422;
+  cursor: pointer;
+  transition: background .18s;
+}
+
+.security-save-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* === E-POSTA Sekmesi === */
+.email-settings-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px #06102b13;
+  padding: 36px 40px 30px 40px;
+  min-width: 780px;
+  max-width: 900px;
+  margin: 0 auto 34px auto;
+}
+
+.email-section-title {
+  font-weight: 700;
+  font-size: 1.14rem;
+  color: #212b36;
+  margin-bottom: 14px;
+}
+
+.email-row {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 16px;
+}
+
+.email-input-group {
+  flex: 1 1 45%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.email-input-group label {
+  font-weight: 600;
+  color: #29354c;
+  font-size: 1.05rem;
+}
+
+.email-input-group input[type="text"],
+.email-input-group input[type="password"],
+.email-input-group input[type="number"] {
+  border: 1.2px solid #e5e8ef;
+  border-radius: 8px;
+  padding: 10px 13px;
+  background: #f8f9fb;
+  font-size: 1.01rem;
+  transition: border .22s;
+}
+
+.email-input-group input:focus {
+  border-color: #1760bf;
+  outline: none;
+}
+
+.email-templates-section {
+  margin-top: 20px;
+}
+
+.email-template-title {
+  font-weight: 600;
+  color: #23336a;
+  font-size: 1.07rem;
+  margin-bottom: 3px;
+}
+
+.email-template-desc {
+  color: #7889aa;
+  font-size: 0.98rem;
+  margin-bottom: 11px;
+}
+
+.email-checkbox-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  gap: 10px;
+}
+
+.email-checkbox-row label {
+  font-size: 1.04rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+}
+
+.email-checkbox-row input[type="checkbox"] {
+  accent-color: #0742f2;
+  width: 20px;
+  height: 20px;
+}
+
+.email-save-btn {
+  background: linear-gradient(90deg, #1760bf 80%, #3d9df2 100%);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 9px;
+  padding: 11px 24px;
+  font-size: 1.08rem;
+  margin-top: 22px;
+  float: right;
+  box-shadow: 0 2px 8px #0a258422;
+  cursor: pointer;
+  transition: background .18s;
+}
+
+.email-save-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* === BİLDİRİMLER Sekmesi === */
+.notifications-settings-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px #06102b13;
+  padding: 36px 40px 30px 40px;
+  min-width: 750px;
+  max-width: 880px;
+  margin: 0 auto 34px auto;
+}
+
+.notifications-section-title {
+  font-weight: 700;
+  font-size: 1.13rem;
+  color: #212b36;
+  margin-bottom: 14px;
+  letter-spacing: .01em;
+}
+
+.notifications-group {
+  margin-bottom: 28px;
+}
+
+.notifications-group-title {
+  font-weight: 600;
+  font-size: 1.09rem;
+  color: #23336a;
+  margin-bottom: 8px;
+}
+
+.notifications-checkbox-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 10px;
+}
+
+.notifications-checkbox-row label {
+  font-size: 1.04rem;
+  font-weight: 500;
+  color: #252c39;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+}
+
+.notifications-checkbox-row input[type="checkbox"] {
+  accent-color: #0742f2;
+  width: 20px;
+  height: 20px;
+}
+
+.notifications-checkbox-desc {
+  color: #7c8bad;
+  font-size: .98rem;
+  margin-left: 4px;
+  font-weight: 400;
+}
+
+.notifications-save-btn {
+  background: linear-gradient(90deg, #1760bf 80%, #3d9df2 100%);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 9px;
+  padding: 11px 24px;
+  font-size: 1.08rem;
+  margin-top: 22px;
+  float: right;
+  box-shadow: 0 2px 8px #0a258422;
+  cursor: pointer;
+  transition: background .18s;
+}
+
+.notifications-save-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* === GÖRÜNÜM Sekmesi === */
+.appearance-settings-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px #06102b13;
+  padding: 36px 40px 32px 40px;
+  min-width: 750px;
+  max-width: 880px;
+  margin: 0 auto 34px auto;
+}
+
+/* --- Logo ve Favicon alanı --- */
+.logo-favicon-row {
+  display: flex;
+  gap: 28px;
+  margin: 32px 0 0 0;
+}
+
+.logo-upload-box,
+.favicon-upload-box {
+  flex: 1;
+  border: 1.7px dashed #b1bad3;
+  background: #f6f9fc;
+  border-radius: 12px;
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #7c8bad;
+  font-size: 1.03rem;
+  cursor: pointer;
+  transition: border 0.18s;
+  margin-bottom: 8px;
+}
+
+.logo-upload-box:hover,
+.favicon-upload-box:hover {
+  border-color: #1760bf;
+}
+
+.logo-upload-box input,
+.favicon-upload-box input {
+  display: none;
+}
+
+/* Kaydet butonu aynen kullanılabilir! */
+.appearance-save-btn {
+  background: linear-gradient(90deg, #1760bf 80%, #3d9df2 100%);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 9px;
+  padding: 11px 24px;
+  font-size: 1.08rem;
+  margin-top: 32px;
+  float: right;
+  box-shadow: 0 2px 8px #0a258422;
+  cursor: pointer;
+  transition: background .18s;
+}
+
+.appearance-save-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+
+/* === GELİŞMİŞ Sekmesi === */
+.advanced-settings-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px #06102b13;
+  padding: 38px 40px 34px 40px;
+  min-width: 750px;
+  max-width: 880px;
+  margin: 0 auto 34px auto;
+}
+
+/* Gelişmiş ayar başlığı */
+.advanced-settings-title {
+  font-size: 1.23rem;
+  color: #213466;
+  font-weight: 600;
+  margin-bottom: 13px;
+}
+
+.advanced-settings-desc {
+  font-size: 1.04rem;
+  color: #4a5c78;
+  margin-bottom: 30px;
+}
+
+/* Ayar satırı (örn: anahtar) */
+.advanced-setting-row {
+  margin-bottom: 22px;
+}
+
+.advanced-setting-label {
+  font-size: 1.07rem;
+  color: #1760bf;
+  font-weight: 500;
+  margin-bottom: 7px;
+  display: block;
+}
+
+.advanced-setting-input,
+.advanced-setting-textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1.4px solid #c3d4f2;
+  border-radius: 8px;
+  background: #f5f7fa;
+  font-size: 1.06rem;
+  color: #202a3a;
+  margin-bottom: 7px;
+  transition: border .16s;
+  resize: vertical;
+}
+
+.advanced-setting-input:focus,
+.advanced-setting-textarea:focus {
+  border-color: #1760bf;
+  outline: none;
+}
+
+/* Kod kutuları ve script textarea özel */
+.advanced-setting-textarea.code,
+.advanced-setting-textarea.script {
+  font-family: "Fira Mono", "Consolas", "Menlo", monospace;
+  font-size: 1.01rem;
+  background: #232b35;
+  color: #c6e6ff;
+  border: 1.7px solid #203c64;
+}
+
+/* Kaydet butonu aynen devam! */
+.advanced-save-btn {
+  background: linear-gradient(90deg, #1760bf 80%, #3d9df2 100%);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 9px;
+  padding: 11px 24px;
+  font-size: 1.08rem;
+  margin-top: 32px;
+  float: right;
+  box-shadow: 0 2px 8px #0a258422;
+  cursor: pointer;
+  transition: background .18s;
+}
+
+.advanced-save-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Veritabanı kutusu */
+.settings-db-maintenance {
+  border-radius: 10px;
+  border: 1.6px solid #ffe8a0;
+  background: #fffbe4;
+  padding: 22px 26px;
+  margin-top: 10px;
+  margin-bottom: 16px;
+}
+.settings-db-maintenance-title {
+  font-weight: 600;
+  color: #836200;
+  margin-bottom: 6px;
+}
+.settings-db-maintenance-desc {
+  color: #7a741a;
+  font-size: 1.04rem;
+  margin-bottom: 18px;
+}
+.settings-db-btn-group {
+  display: flex;
+  gap: 12px;
+}
+.settings-db-btn {
+  background: #ffc32b;
+  border: none;
+  color: #212b36;
+  font-weight: 600;
+  padding: 9px 18px;
+  border-radius: 7px;
+  font-size: 1.01rem;
+  cursor: pointer;
+  transition: background .16s;
+}
+.settings-db-btn:hover {
+  background: #ffd673;
+}
+.settings-refresh-btn {
+  background: #f2f4fb;
+  border: 1.2px solid #ccd3e7;
+  color: #214080;
+  font-weight: 500;
+  border-radius: 7px;
+  padding: 7px 13px;
+  cursor: pointer;
+  transition: background .15s;
+}
+.settings-refresh-btn:hover {
+  background: #e5efff;
+}
+
+@keyframes adminModalPop {
+  from {
+    transform: scale(0.96) translateY(14px);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+/* === Responsive === */
+@media (max-width: 1000px) {
+  .admin-main {
+    padding: 22px 7vw 24px 7vw;
+  }
+  .admin-sideboxes {
+    width: 100%;
+  }
+  .admin-bottom-row {
+    flex-direction: column;
+  }
+  .admin-sidebar {
+    width: 64px;
+    padding: 14px 0;
+  }
+  .admin-users-table th, .admin-users-table td {
+    padding: 9px 5px;
+}
+  .admin-header-row {
+    flex-direction: column; 
+    align-items: flex-start; 
+    gap: 8px;
+}
+  .admin-users-table { 
+    min-width: 550px; 
+}
+}
+@media (max-width: 1100px) {
+  .admin-modal-content,
+  .admin-filter-modal-content {
+    min-width: 90vw !important;
+    padding: 20px 24px;
+  }
+  .admin-filter-card {
+    max-width: 100%;
+    border-radius: 20px !important;
+    box-shadow: 0 4px 16px rgba(35, 64, 167, 0.1);
+    padding: 20px 18px;
+  }
+  .admin-modal-actions {
+    justify-content: center;
+    margin-top: 18px;
+  }
+}
