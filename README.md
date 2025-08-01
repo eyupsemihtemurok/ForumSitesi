@@ -16,8 +16,6 @@ Forum İstatistikleri & Çevrimiçi Üyeler: Anlık istatistikler, çevrimiçi k
 
 Bildirim Sistemi: Gerçek zamanlı bildirimler
 
-Gelişmiş Arama: Elasticsearch tabanlı hızlı ve doğru arama
-
 Karanlık & Aydınlık Tema: Modern ve duyarlı (responsive) arayüz, tam mobil uyum
 
 Admin Paneli: Kullanıcı ve içerik yönetimi
@@ -86,8 +84,6 @@ Posts & Comments: Categorized topics, threaded comments, file attachments
 Forum Stats & Online Users: Real-time statistics, online user list
 
 Notification System: Instant notifications
-
-Advanced Search: Fast and accurate Elasticsearch integration
 
 Light & Dark Theme: Modern, responsive UI with mobile support
 
