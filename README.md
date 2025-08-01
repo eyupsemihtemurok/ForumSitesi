@@ -23,47 +23,43 @@ Admin Paneli: Kullanıcı ve içerik yönetimi
 🛠️ Kullanılan Teknolojiler
 Frontend:
 
-React.js (Vite + JSX)
+-React.js (Vite + JSX)
 
-Axios
+-Axios
 
-Context API
+-Context API
 
-react-router-dom
+-React-router-dom
 
-react-icons
+-React-icons
 
-Responsive CSS (Custom, dark/light mode destekli)
+-Responsive CSS (Custom, dark/light mode destekli)
 
 Backend:
 
-Node.js
+-Node.js
 
-Express.js
+-Express.js
 
-JWT Authentication
+-JWT Authentication
 
-Multer (dosya upload)
+-Multer (dosya upload)
 
-bcrypt (şifreleme)
+-bcrypt (şifreleme)
 
-Rate Limiting, Email Verification (Mailtrap ile)
+-Rate Limiting, Email Verification
 
 Veritabanı & Diğer:
 
-MySQL
-
-Elasticsearch
-
-Docker (Geliştirme ortamı)
+-MySQL
 
 Ek Özellikler:
 
-API tabanlı iletişim
+-API tabanlı iletişim
 
-Güvenlik ve hata yönetimi
+-Güvenlik ve hata yönetimi
 
-Modern ve kolay kullanımlı UI/UX
+-Modern ve kolay kullanımlı UI/UX
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -92,44 +88,40 @@ Admin Panel: User and content management
 🛠️ Tech Stack
 Frontend:
 
-React.js (Vite + JSX)
+-React.js (Vite + JSX)
 
-Axios
+-Axios
 
-Context API
+-Context API
 
-react-router-dom
+-react-router-dom
 
-react-icons
+-react-icons
 
-Responsive Custom CSS (with dark/light mode)
+-Responsive Custom CSS (with dark/light mode)
 
 Backend:
 
-Node.js
+-Node.js
 
-Express.js
+-Express.js
 
-JWT Authentication
+-JWT Authentication
 
-Multer (file upload)
+-Multer (file upload)
 
-bcrypt (encryption)
+-bcrypt (encryption)
 
-Rate Limiting, Email Verification (Mailtrap)
+-Rate Limiting, Email Verification
 
 Database & Others:
 
-MySQL
-
-Elasticsearch
-
-Docker (for development)
+-MySQL
 
 Extra:
 
-API-based communication
+-API-based communication
 
-Security & error handling
+-Security & error handling
 
-Modern, user-friendly UI/UX
+-Modern, user-friendly UI/UX
